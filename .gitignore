@@ -1,0 +1,49 @@
+# Environment & secrets
+.env
+.env.*
+backend/.env
+backend/.env.*
+frontend/.env
+frontend/.env.*
+!.env.example
+*.local
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Databases
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+*.log
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Eval transient outputs (keep verified final M6 benchmark reports)
+backend/evals/results/*.json
+!backend/evals/results/.gitkeep
+!backend/evals/results/eval_agent_20261227_084934.json
+!backend/evals/results/eval_mcp_backend_20261227_082841.json
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

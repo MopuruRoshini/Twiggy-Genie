@@ -1,0 +1,1976 @@
+{
+  "R001": {
+    "source": "editorial_generated",
+    "file": "bengaluru_restaurant_storefront_1797873837368.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 81447,
+    "sha256": "7112982751c25e3870fa39c498f8f94ef030e7d61923a610aeccc1f78894686b",
+    "image_path": "/images/restaurants/R001.jpg"
+  },
+  "R002": {
+    "source": "editorial_generated",
+    "file": "mumbai_veranda_restaurant_1797873839117.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 96313,
+    "sha256": "540589019e023c3e482cd84395862737e9bc26e2250e0bba390c7f93a091fdf5",
+    "image_path": "/images/restaurants/R002.jpg"
+  },
+  "R003": {
+    "source": "editorial_generated",
+    "file": "minimalist_modern_chinese_restaurant_delhi_1797873840470.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 69247,
+    "sha256": "3c18cebc10700f377d7c6bea5ac7a2dfc0f096a0fee4375ec7d23235ad7a5203",
+    "image_path": "/images/restaurants/R003.jpg"
+  },
+  "R004": {
+    "source": "editorial_generated",
+    "file": "hyderabadi_courtyard_dining_1797874165270.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 93005,
+    "sha256": "a4e5b13daf47cdbe611649e5bbcd233bc2c3d1689c56b8367b085e83e382878e",
+    "image_path": "/images/restaurants/R004.jpg"
+  },
+  "R006": {
+    "source": "editorial_generated",
+    "file": "chennai_botanical_cafe_1797874164488.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 109522,
+    "sha256": "ae98bbffaa58240e11b34c8fbc7dc7e6da13302c7452fc43d8565ef5dcabce16",
+    "image_path": "/images/restaurants/R006.jpg"
+  },
+  "R005": {
+    "source": "editorial_generated",
+    "file": "pune_bistro_interior_1797874166611.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 84081,
+    "sha256": "fa26506c7b1886819d9ff612a92975dfd17d05c5d81cf7ee2b12ed3e380f0ef1",
+    "image_path": "/images/restaurants/R005.jpg"
+  },
+  "R007": {
+    "source": "editorial_generated",
+    "file": "bengaluru_patisserie_veranda_interior_1797874195472.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 69010,
+    "sha256": "be6100c7b0a02ccd284f344ef091040a9f8f2c0c7a0425fb8399532aca553fed",
+    "image_path": "/images/restaurants/R007.jpg"
+  },
+  "R008": {
+    "source": "editorial_generated",
+    "file": "mumbai_boutique_restaurant_storefront_1797874194953.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 78919,
+    "sha256": "aa93ef42fa60ec0cbef699d6c7797286c83031a016f34a96fb37a4d6704b01b8",
+    "image_path": "/images/restaurants/R008.jpg"
+  },
+  "R031": {
+    "source": "editorial_generated",
+    "file": "bengaluru_dessert_cafe_interior_1797874237624.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 69059,
+    "sha256": "7444c29d1109219085651b061a3e9192775363fdc4a03b242eeed342034d448b",
+    "image_path": "/images/restaurants/R031.jpg"
+  },
+  "R073": {
+    "source": "editorial_generated",
+    "file": "bengaluru_dining_room_1797874239483.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 77863,
+    "sha256": "a5ff0fdb593d5b1dccd9d9902cf489073af44c974470e97c7ff670a61a4f1eb7",
+    "image_path": "/images/restaurants/R073.jpg"
+  },
+  "R109": {
+    "source": "editorial_generated",
+    "file": "bengaluru_cafe_interior_clean_1797874255476.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 94652,
+    "sha256": "cb3e071042e6f4c878496a3c9baf799fa31d2a6159624e4d32bf62fb2269ec69",
+    "image_path": "/images/restaurants/R109.jpg"
+  },
+  "R009": {
+    "restaurant_id": "R009",
+    "name": "Dragon Express 9",
+    "cuisine": "North Indian",
+    "city": "Delhi",
+    "source": "Unsplash-Commons",
+    "title": "File:BB Coffee Shop (Unsplash).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:BB_Coffee_Shop_(Unsplash).jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 69011,
+    "sha256": "8794b6611ed3a22122104da3c6f31d7038613c7ac157a734b31963e02af50461",
+    "aesthetic_score": -23.7,
+    "image_path": "/images/restaurants/R009.jpg"
+  },
+  "R010": {
+    "restaurant_id": "R010",
+    "name": "Tiffin Hub 10",
+    "cuisine": "South Indian",
+    "city": "Hyderabad",
+    "source": "Unsplash-Commons",
+    "title": "File:Boston (Unsplash).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Boston_(Unsplash).jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 110642,
+    "sha256": "adcca04ac24ab8692700bba58b2346419e1a0c7f7603d678797c2fb13072b09e",
+    "aesthetic_score": -28.9,
+    "image_path": "/images/restaurants/R010.jpg"
+  },
+  "R011": {
+    "restaurant_id": "R011",
+    "name": "Desi Darbar 11",
+    "cuisine": "Chinese",
+    "city": "Pune",
+    "source": "Unsplash-Commons",
+    "title": "File:Cafe Daydream (Unsplash).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cafe_Daydream_(Unsplash).jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 102460,
+    "sha256": "438dbf70e5efce69b59a244db4930e856dbe9c7f116f448fc77ce68e4ef15a3b",
+    "aesthetic_score": -13.0,
+    "image_path": "/images/restaurants/R011.jpg"
+  },
+  "R012": {
+    "restaurant_id": "R012",
+    "name": "Desi House 12",
+    "cuisine": "Biryani",
+    "city": "Chennai",
+    "source": "Unsplash-Commons",
+    "title": "File:Ceramics, Cafe, Camera (Unsplash).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ceramics,_Cafe,_Camera_(Unsplash).jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 49262,
+    "sha256": "ec02f8cd0587a2d15d6b7ad66a907dcc70fc5ff7303387e072e16f197b29611a",
+    "aesthetic_score": -6.0,
+    "image_path": "/images/restaurants/R012.jpg"
+  },
+  "R013": {
+    "restaurant_id": "R013",
+    "name": "Spice Junction 13",
+    "cuisine": "Street Food",
+    "city": "Bengaluru",
+    "source": "Unsplash-Commons",
+    "title": "File:Chatting in a coffee shop (Unsplash).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Chatting_in_a_coffee_shop_(Unsplash).jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 117321,
+    "sha256": "d5775fe868cbd9858ed1792df10147eb1066fffde40fac61a38e68b5bdb15162",
+    "aesthetic_score": -24.6,
+    "image_path": "/images/restaurants/R013.jpg"
+  },
+  "R014": {
+    "restaurant_id": "R014",
+    "name": "Urban Kitchen 14",
+    "cuisine": "Healthy",
+    "city": "Mumbai",
+    "source": "Unsplash-Commons",
+    "title": "File:Coffee in Montreal (Unsplash).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Coffee_in_Montreal_(Unsplash).jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 54800,
+    "sha256": "028d5eb57824e9a9d2cdf344f57f9a7315a7aabb76a10e2ff35301dec6a92595",
+    "aesthetic_score": 4.7,
+    "image_path": "/images/restaurants/R014.jpg"
+  },
+  "R015": {
+    "restaurant_id": "R015",
+    "name": "Spice Kitchen 15",
+    "cuisine": "Seafood",
+    "city": "Delhi",
+    "source": "Unsplash-Commons",
+    "title": "File:Coffee machine grinding beans (Unsplash).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Coffee_machine_grinding_beans_(Unsplash).jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 62226,
+    "sha256": "f9e12a809f726f0d00fc2f36596b7497c255061cba6c440e020295474cee0ffe",
+    "aesthetic_score": -10.1,
+    "image_path": "/images/restaurants/R015.jpg"
+  },
+  "R016": {
+    "restaurant_id": "R016",
+    "name": "Spice Kitchen 16",
+    "cuisine": "Seafood",
+    "city": "Hyderabad",
+    "source": "Unsplash-Commons",
+    "title": "File:Coffee shop entrance in Leiden (Unsplash).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Coffee_shop_entrance_in_Leiden_(Unsplash).jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 90517,
+    "sha256": "730343c8440902c54b1db6020c6a41d1e65374cc21dd01d919772b7a8d4782ad",
+    "aesthetic_score": -9.2,
+    "image_path": "/images/restaurants/R016.jpg"
+  },
+  "R017": {
+    "restaurant_id": "R017",
+    "name": "Masala Kitchen 17",
+    "cuisine": "North Indian",
+    "city": "Pune",
+    "source": "Unsplash-Commons",
+    "title": "File:Conference room behind glass (Unsplash).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Conference_room_behind_glass_(Unsplash).jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 84120,
+    "sha256": "15716f79318679fb4f591d47e228ce58995cc324940393299a895ebf97ddd4c8",
+    "aesthetic_score": -31.2,
+    "image_path": "/images/restaurants/R017.jpg"
+  },
+  "R018": {
+    "restaurant_id": "R018",
+    "name": "Masala Junction 18",
+    "cuisine": "South Indian",
+    "city": "Chennai",
+    "source": "Unsplash-Commons",
+    "title": "File:Confused. (Unsplash).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Confused._(Unsplash).jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 64982,
+    "sha256": "ea7669e4dd354762ae2d6d47bd0c05e4d72a16c28e3461b6b43c25cab2eaac85",
+    "aesthetic_score": 8.6,
+    "image_path": "/images/restaurants/R018.jpg"
+  },
+  "R019": {
+    "restaurant_id": "R019",
+    "name": "Royal Co 19",
+    "cuisine": "Chinese",
+    "city": "Bengaluru",
+    "source": "Unsplash-Commons",
+    "title": "File:Cozy caf\u00e9 entrance (Unsplash).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cozy_caf%C3%A9_entrance_(Unsplash).jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 138852,
+    "sha256": "0a959967049289951f331857776fa540ea726827287f33b40a24754fe6a865c3",
+    "aesthetic_score": -7.6,
+    "image_path": "/images/restaurants/R019.jpg"
+  },
+  "R020": {
+    "restaurant_id": "R020",
+    "name": "Green House 20",
+    "cuisine": "Biryani",
+    "city": "Mumbai",
+    "source": "Unsplash-Commons",
+    "title": "File:Cozy coffee shop corner (Unsplash).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cozy_coffee_shop_corner_(Unsplash).jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 98740,
+    "sha256": "87153cda77d085e6d2f10ae9eba9bc98f875570ccc69ac6f03ac68668ac1fce6",
+    "aesthetic_score": 0.2,
+    "image_path": "/images/restaurants/R020.jpg"
+  },
+  "R021": {
+    "restaurant_id": "R021",
+    "name": "Dosa Cafe 21",
+    "cuisine": "Street Food",
+    "city": "Delhi",
+    "source": "Unsplash-Commons",
+    "title": "File:Dining with a view (Unsplash).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Dining_with_a_view_(Unsplash).jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 60945,
+    "sha256": "599d3177f06da0b2277f96ea7d508173f2838d846c9f95165ce8a514d268112d",
+    "aesthetic_score": -30.5,
+    "image_path": "/images/restaurants/R021.jpg"
+  },
+  "R022": {
+    "restaurant_id": "R022",
+    "name": "Tiffin Express 22",
+    "cuisine": "Seafood",
+    "city": "Hyderabad",
+    "source": "Unsplash-Commons",
+    "title": "File:Dinner at a bistro (Unsplash).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Dinner_at_a_bistro_(Unsplash).jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 70847,
+    "sha256": "5feaae6cf485bed57b00cb24d784284c60c8b50f78af3470a386246df80eb656",
+    "aesthetic_score": -20.0,
+    "image_path": "/images/restaurants/R022.jpg"
+  },
+  "R023": {
+    "restaurant_id": "R023",
+    "name": "Chaat Point 23",
+    "cuisine": "Desserts",
+    "city": "Pune",
+    "source": "Unsplash-Commons",
+    "title": "File:Drip brewing (Unsplash).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Drip_brewing_(Unsplash).jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 62464,
+    "sha256": "171d60b1f51243683ed33e69a3c6472e5f66af0a6486a757693be26b22de2d5d",
+    "aesthetic_score": -27.9,
+    "image_path": "/images/restaurants/R023.jpg"
+  },
+  "R024": {
+    "restaurant_id": "R024",
+    "name": "Urban Darbar 24",
+    "cuisine": "Seafood",
+    "city": "Chennai",
+    "source": "Unsplash-Commons",
+    "title": "File:Empty coffee shop interior with wooden table and water skis.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Empty_coffee_shop_interior_with_wooden_table_and_water_skis.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 102853,
+    "sha256": "51563ec9efbaa91eee663a0f175e360c909d22072d1f416a465911ccb87d0bb6",
+    "aesthetic_score": -21.1,
+    "image_path": "/images/restaurants/R024.jpg"
+  },
+  "R025": {
+    "restaurant_id": "R025",
+    "name": "Dosa Co 25",
+    "cuisine": "North Indian",
+    "city": "Bengaluru",
+    "source": "Unsplash-Commons",
+    "title": "File:Empty cozy caf\u00e9 (Unsplash).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Empty_cozy_caf%C3%A9_(Unsplash).jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 87754,
+    "sha256": "be30f40c3c41166651e7d96ea8f68dc0cf26b9ccf77a9e0364d41f3149ae0afa",
+    "aesthetic_score": -5.2,
+    "image_path": "/images/restaurants/R025.jpg"
+  },
+  "R026": {
+    "restaurant_id": "R026",
+    "name": "Urban Co 26",
+    "cuisine": "South Indian",
+    "city": "Mumbai",
+    "source": "Unsplash-Commons",
+    "title": "File:Going out for a coffee (Unsplash).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Going_out_for_a_coffee_(Unsplash).jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 39735,
+    "sha256": "0c064a87a4f724a298ddffab35141b1da82b74339f11b47f74906251bf7e2795",
+    "aesthetic_score": 14.5,
+    "image_path": "/images/restaurants/R026.jpg"
+  },
+  "R027": {
+    "restaurant_id": "R027",
+    "name": "Sweet House 27",
+    "cuisine": "Chinese",
+    "city": "Delhi",
+    "source": "Unsplash-Commons",
+    "title": "File:Good Things Come to Those Who Hustle (Unsplash).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Good_Things_Come_to_Those_Who_Hustle_(Unsplash).jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 42256,
+    "sha256": "1ab83a205682429bd8ba57a374d1656dc7a7fc4f3acdfae66acdb2233aaadc12",
+    "aesthetic_score": -7.9,
+    "image_path": "/images/restaurants/R027.jpg"
+  },
+  "R028": {
+    "restaurant_id": "R028",
+    "name": "Urban Express 28",
+    "cuisine": "Biryani",
+    "city": "Hyderabad",
+    "source": "Unsplash-Commons",
+    "title": "File:Grandmama's Caf\u00e9, Mumbai, India (Unsplash).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Grandmama%27s_Caf%C3%A9,_Mumbai,_India_(Unsplash).jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 87463,
+    "sha256": "9850af3f17c1156f9098bf6c703301ab98adc1bd24c6e1519deec6923bdd92f0",
+    "aesthetic_score": -10.6,
+    "image_path": "/images/restaurants/R028.jpg"
+  },
+  "R029": {
+    "restaurant_id": "R029",
+    "name": "Tadka Junction 29",
+    "cuisine": "South Indian",
+    "city": "Pune",
+    "source": "Unsplash-Commons",
+    "title": "File:Green New York coffee shop entrance (Unsplash).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Green_New_York_coffee_shop_entrance_(Unsplash).jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 95824,
+    "sha256": "0629ae8a374d7d87fd8ff887696847de181811821ddcfd03958e1ae22bee465b",
+    "aesthetic_score": -22.1,
+    "image_path": "/images/restaurants/R029.jpg"
+  },
+  "R030": {
+    "restaurant_id": "R030",
+    "name": "Green Express 30",
+    "cuisine": "Healthy",
+    "city": "Chennai",
+    "source": "Unsplash-Commons",
+    "title": "File:Hotel du Vin and Bistro Tunbridge Wells, Royal Tunbridge Wells, United Kingdom (Unsplash).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Hotel_du_Vin_and_Bistro_Tunbridge_Wells,_Royal_Tunbridge_Wells,_United_Kingdom_(Unsplash).jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 36515,
+    "sha256": "493053cb4b4bac9818cfe45c4b480b1784e5769e31a8c9e9e5bc7dae68644169",
+    "aesthetic_score": -28.2,
+    "image_path": "/images/restaurants/R030.jpg"
+  },
+  "R032": {
+    "restaurant_id": "R032",
+    "name": "Dosa Point 32",
+    "cuisine": "Seafood",
+    "city": "Mumbai",
+    "source": "Unsplash-Commons",
+    "title": "File:Latte Couple (Unsplash).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Latte_Couple_(Unsplash).jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 50877,
+    "sha256": "1fa19d9d29e29fb927a080096d9f3fb1cc3c9c0b4463bc24ebae1f0b713ffe64",
+    "aesthetic_score": 8.7,
+    "image_path": "/images/restaurants/R032.jpg"
+  },
+  "R033": {
+    "restaurant_id": "R033",
+    "name": "Tadka Express 33",
+    "cuisine": "North Indian",
+    "city": "Delhi",
+    "source": "Unsplash-Commons",
+    "title": "File:New Home (Unsplash).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:New_Home_(Unsplash).jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 59046,
+    "sha256": "f48dbeeaf4f7ca4f518f1559ac56f5c57bda97cb6bcedd4ce8e44d8a389839af",
+    "aesthetic_score": 17.0,
+    "image_path": "/images/restaurants/R033.jpg"
+  },
+  "R034": {
+    "restaurant_id": "R034",
+    "name": "Chaat Darbar 34",
+    "cuisine": "South Indian",
+    "city": "Hyderabad",
+    "source": "Unsplash-Commons",
+    "title": "File:Outdoor Cafe (Unsplash).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Outdoor_Cafe_(Unsplash).jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 84070,
+    "sha256": "0b8b1857cb8e6cc2882477a18d6c728a0851107b5537b1160a41f5087882d193",
+    "aesthetic_score": -20.0,
+    "image_path": "/images/restaurants/R034.jpg"
+  },
+  "R035": {
+    "restaurant_id": "R035",
+    "name": "Dosa Point 35",
+    "cuisine": "Chinese",
+    "city": "Pune",
+    "source": "Unsplash-Commons",
+    "title": "File:Rawpixel.com 2017-02-20 (Unsplash).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Rawpixel.com_2017-02-20_(Unsplash).jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 63566,
+    "sha256": "c5e01725de18fc8283f4e81740dec8d517e1e505294e2d3370416d9c43ca33ad",
+    "aesthetic_score": -14.4,
+    "image_path": "/images/restaurants/R035.jpg"
+  },
+  "R036": {
+    "restaurant_id": "R036",
+    "name": "Sweet Kitchen 36",
+    "cuisine": "Biryani",
+    "city": "Chennai",
+    "source": "Unsplash-Commons",
+    "title": "File:Red Deer coffee shop (Unsplash).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Red_Deer_coffee_shop_(Unsplash).jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 70789,
+    "sha256": "b2cb1746873e7aa4e3f7e2e8e48e73cd9bdb7e9778570ba6bd9f37995ded9b4f",
+    "aesthetic_score": -1.0,
+    "image_path": "/images/restaurants/R036.jpg"
+  },
+  "R037": {
+    "restaurant_id": "R037",
+    "name": "Urban Co 37",
+    "cuisine": "Street Food",
+    "city": "Bengaluru",
+    "source": "Unsplash-Commons",
+    "title": "File:Restaurant Patio Furniture (Unsplash).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Restaurant_Patio_Furniture_(Unsplash).jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 55209,
+    "sha256": "e7d43ec6f115c586b578630a2dc07e2a16d5e16608cd0f48f6e381be16365d0e",
+    "aesthetic_score": -4.1,
+    "image_path": "/images/restaurants/R037.jpg"
+  },
+  "R038": {
+    "restaurant_id": "R038",
+    "name": "Dosa Point 38",
+    "cuisine": "Healthy",
+    "city": "Mumbai",
+    "source": "Unsplash-Commons",
+    "title": "File:Reykjav\u00edk, Iceland (Unsplash).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Reykjav%C3%ADk,_Iceland_(Unsplash).jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 56602,
+    "sha256": "cb6151a7ddf8b49a1699b9693d23ab5a9e104ecaa7cd0261ac563c8d15199731",
+    "aesthetic_score": -24.5,
+    "image_path": "/images/restaurants/R038.jpg"
+  },
+  "R039": {
+    "restaurant_id": "R039",
+    "name": "Sweet Kitchen 39",
+    "cuisine": "Desserts",
+    "city": "Delhi",
+    "source": "Unsplash-Commons",
+    "title": "File:Round table in a bright room (Unsplash).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Round_table_in_a_bright_room_(Unsplash).jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 54666,
+    "sha256": "1aac6d29b59a19b3cffa197e6f0a7acc27ebac5aefd1d0e42925c1035b17d8b7",
+    "aesthetic_score": 6.4,
+    "image_path": "/images/restaurants/R039.jpg"
+  },
+  "R040": {
+    "restaurant_id": "R040",
+    "name": "Sweet Express 40",
+    "cuisine": "Seafood",
+    "city": "Hyderabad",
+    "source": "Unsplash-Commons",
+    "title": "File:Sweet Treat after Work (Unsplash).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sweet_Treat_after_Work_(Unsplash).jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 52784,
+    "sha256": "684419e2d53476d1d17740bbaddd17202a4c761f3caa4e91d34e5faadbbed448",
+    "aesthetic_score": -3.6,
+    "image_path": "/images/restaurants/R040.jpg"
+  },
+  "R041": {
+    "restaurant_id": "R041",
+    "name": "Dosa House 41",
+    "cuisine": "North Indian",
+    "city": "Pune",
+    "source": "Unsplash-Commons",
+    "title": "File:Taking notes at a coffee table (Unsplash).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Taking_notes_at_a_coffee_table_(Unsplash).jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 79514,
+    "sha256": "8f0bd1bf788a0f3a19963c514112af8a1e1441411f63a607c7323eb78989d39c",
+    "aesthetic_score": -12.5,
+    "image_path": "/images/restaurants/R041.jpg"
+  },
+  "R042": {
+    "restaurant_id": "R042",
+    "name": "Biryani Co 42",
+    "cuisine": "South Indian",
+    "city": "Chennai",
+    "source": "Unsplash-Commons",
+    "title": "File:The Anchor Coffee House, Manchester, United Kingdom (Unsplash).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Anchor_Coffee_House,_Manchester,_United_Kingdom_(Unsplash).jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 52206,
+    "sha256": "07cf2fc46d64d20204691c55962ca406682a056684fc8f46d8fd9f2fec7697db",
+    "aesthetic_score": -9.3,
+    "image_path": "/images/restaurants/R042.jpg"
+  },
+  "R043": {
+    "restaurant_id": "R043",
+    "name": "Grill Co 43",
+    "cuisine": "North Indian",
+    "city": "Bengaluru",
+    "source": "Unsplash-Commons",
+    "title": "File:The Wheelhouse Coffee (Unsplash).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_Wheelhouse_Coffee_(Unsplash).jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 97160,
+    "sha256": "c4b810172fbf20aba5953e6584045e33eac1290d6b234909a71977a259097d14",
+    "aesthetic_score": -3.1,
+    "image_path": "/images/restaurants/R043.jpg"
+  },
+  "R044": {
+    "restaurant_id": "R044",
+    "name": "Chaat Corner 44",
+    "cuisine": "Biryani",
+    "city": "Mumbai",
+    "source": "Unsplash-Commons",
+    "title": "File:The invisible attendant (Unsplash).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:The_invisible_attendant_(Unsplash).jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 104441,
+    "sha256": "443ec244d1a5cad4177e869889cdff91a23e4c27994392342763b6ef0deb81d4",
+    "aesthetic_score": 14.9,
+    "image_path": "/images/restaurants/R044.jpg"
+  },
+  "R045": {
+    "restaurant_id": "R045",
+    "name": "Chaat Corner 45",
+    "cuisine": "Street Food",
+    "city": "Delhi",
+    "source": "Unsplash-Commons",
+    "title": "File:Trendy Cafe (Unsplash).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Trendy_Cafe_(Unsplash).jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 104023,
+    "sha256": "340804b8ef115a8c645a6822624891710cd5b7bd8c613c7d1fac2fabcf8192b0",
+    "aesthetic_score": -0.8,
+    "image_path": "/images/restaurants/R045.jpg"
+  },
+  "R046": {
+    "restaurant_id": "R046",
+    "name": "Royal Kitchen 46",
+    "cuisine": "Healthy",
+    "city": "Hyderabad",
+    "source": "Unsplash-Commons",
+    "title": "File:Two men at coffee shop counter (Unsplash).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Two_men_at_coffee_shop_counter_(Unsplash).jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 87987,
+    "sha256": "9f848ea38dca85a95092790005481f12db635b4d44b715d54b0729295661dee5",
+    "aesthetic_score": -0.6,
+    "image_path": "/images/restaurants/R046.jpg"
+  },
+  "R047": {
+    "restaurant_id": "R047",
+    "name": "Coastal Point 47",
+    "cuisine": "Desserts",
+    "city": "Pune",
+    "source": "Unsplash-Commons",
+    "title": "File:Water skis in a cozy coffee shop (Unsplash).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Water_skis_in_a_cozy_coffee_shop_(Unsplash).jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 102811,
+    "sha256": "1d836a5b1517d6873a4ff5521d3d9f0077e0616a5394ebd44018972e188373b1",
+    "aesthetic_score": -21.0,
+    "image_path": "/images/restaurants/R047.jpg"
+  },
+  "R048": {
+    "restaurant_id": "R048",
+    "name": "Chaat House 48",
+    "cuisine": "Seafood",
+    "city": "Chennai",
+    "source": "Unsplash-Commons",
+    "title": "File:Where is my seat? (Unsplash).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Where_is_my_seat%3F_(Unsplash).jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 115608,
+    "sha256": "259a17b70cfc48a6812529702a3ebdc87bed642cda9694b84bf169c0ef90db2f",
+    "aesthetic_score": -15.6,
+    "image_path": "/images/restaurants/R048.jpg"
+  },
+  "R049": {
+    "restaurant_id": "R049",
+    "name": "Chaat House 49",
+    "cuisine": "North Indian",
+    "city": "Bengaluru",
+    "source": "Unsplash-Commons",
+    "title": "File:White cup and MacBook (Unsplash).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:White_cup_and_MacBook_(Unsplash).jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 60476,
+    "sha256": "fdf5ab4d3e70e8c5778b1e5690c7c475e8e9f48962ce0fef2cd74d4f562da195",
+    "aesthetic_score": -8.1,
+    "image_path": "/images/restaurants/R049.jpg"
+  },
+  "R050": {
+    "restaurant_id": "R050",
+    "name": "Spice Point 50",
+    "cuisine": "Street Food",
+    "city": "Mumbai",
+    "source": "Category:Quality_images_of_restaurants",
+    "title": "File:2014 Tbilisi, Pub Warszawa.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:2014_Tbilisi,_Pub_Warszawa.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 111223,
+    "sha256": "10f396a1f27b582324af7e5ede864d839a99eee03221894122163c7c82cd425b",
+    "aesthetic_score": -4.0,
+    "image_path": "/images/restaurants/R050.jpg"
+  },
+  "R051": {
+    "restaurant_id": "R051",
+    "name": "Dosa Junction 51",
+    "cuisine": "Chinese",
+    "city": "Delhi",
+    "source": "Category:Quality_images_of_restaurants",
+    "title": "File:2016 Singapur, Kampong Glam, Restauracja na ulicy Muscat.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:2016_Singapur,_Kampong_Glam,_Restauracja_na_ulicy_Muscat.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 97392,
+    "sha256": "d1eb05830038f4dddbd0b5eee2c5fed54adf8430ae5b94d219d060222484d285",
+    "aesthetic_score": 10.8,
+    "image_path": "/images/restaurants/R051.jpg"
+  },
+  "R052": {
+    "restaurant_id": "R052",
+    "name": "Urban Junction 52",
+    "cuisine": "Biryani",
+    "city": "Hyderabad",
+    "source": "Category:Quality_images_of_restaurants",
+    "title": "File:A la maison Commune Villeneuve d'Ascq.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_la_maison_Commune_Villeneuve_d%27Ascq.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 84122,
+    "sha256": "cbf7dc097f98dd9993ec1ea43895c3f479af3ca7be5ae8b42c4fe9a7f4fff130",
+    "aesthetic_score": 2.4,
+    "image_path": "/images/restaurants/R052.jpg"
+  },
+  "R053": {
+    "restaurant_id": "R053",
+    "name": "Dosa Cafe 53",
+    "cuisine": "Street Food",
+    "city": "Pune",
+    "source": "Category:Quality_images_of_restaurants",
+    "title": "File:Aarnintie 1 Rantsila 20120715.JPG",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Aarnintie_1_Rantsila_20120715.JPG",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 102791,
+    "sha256": "d1c61726e8364b9930c16dde896dc8ae3aa24992b192a6c1c7ff4f5d3c813a19",
+    "aesthetic_score": 4.7,
+    "image_path": "/images/restaurants/R053.jpg"
+  },
+  "R054": {
+    "restaurant_id": "R054",
+    "name": "Tiffin Corner 54",
+    "cuisine": "Healthy",
+    "city": "Chennai",
+    "source": "Category:Quality_images_of_restaurants",
+    "title": "File:At Almer\u00eda 2022 19.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:At_Almer%C3%ADa_2022_19.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 104387,
+    "sha256": "a3ce6e978baab85b0bccb320dcfe485b7ecadd9875e4856c60c88fbf2b753f13",
+    "aesthetic_score": 4.1,
+    "image_path": "/images/restaurants/R054.jpg"
+  },
+  "R055": {
+    "restaurant_id": "R055",
+    "name": "Desi Cafe 55",
+    "cuisine": "Desserts",
+    "city": "Bengaluru",
+    "source": "Category:Quality_images_of_restaurants",
+    "title": "File:At Paraty 2023 441.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:At_Paraty_2023_441.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 137416,
+    "sha256": "bc4eb27f4ceb8a6af470f5ad4a751c7ba2da4099782439e97700d57a9054caa9",
+    "aesthetic_score": 10.5,
+    "image_path": "/images/restaurants/R055.jpg"
+  },
+  "R056": {
+    "restaurant_id": "R056",
+    "name": "Tadka Cafe 56",
+    "cuisine": "Seafood",
+    "city": "Mumbai",
+    "source": "Category:Quality_images_of_restaurants",
+    "title": "File:At Tenerife 2023 046.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:At_Tenerife_2023_046.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 95449,
+    "sha256": "b9e258fc1a6ba4105bb423ee3fc1bf69aa803b79c66052d7d634d59c17951a95",
+    "aesthetic_score": -45.1,
+    "image_path": "/images/restaurants/R056.jpg"
+  },
+  "R057": {
+    "restaurant_id": "R057",
+    "name": "Tadka Co 57",
+    "cuisine": "Healthy",
+    "city": "Delhi",
+    "source": "Category:Quality_images_of_restaurants",
+    "title": "File:Bosphorus, Anadolu Kava\u011f\u0131, Turkey 001.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bosphorus,_Anadolu_Kava%C4%9F%C4%B1,_Turkey_001.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 149413,
+    "sha256": "e157f7641e156008bfad2586121ead301012d8eda4c3eda31c21759b88eb13fe",
+    "aesthetic_score": -31.3,
+    "image_path": "/images/restaurants/R057.jpg"
+  },
+  "R058": {
+    "restaurant_id": "R058",
+    "name": "Dosa Darbar 58",
+    "cuisine": "South Indian",
+    "city": "Hyderabad",
+    "source": "Category:Quality_images_of_restaurants",
+    "title": "File:Brodies Coffee Co, Gorsedd Gardens, Cardiff.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Brodies_Coffee_Co,_Gorsedd_Gardens,_Cardiff.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 163024,
+    "sha256": "79f83975edcb2c21c9acc061070a584d8caecffc6722ddd474b430fc387b892e",
+    "aesthetic_score": -42.3,
+    "image_path": "/images/restaurants/R058.jpg"
+  },
+  "R059": {
+    "restaurant_id": "R059",
+    "name": "Grill Cafe 59",
+    "cuisine": "Chinese",
+    "city": "Pune",
+    "source": "Category:Quality_images_of_restaurants",
+    "title": "File:Caf\u00e9 \"Le Pont Royal\" on Rue de la Gare in Maubray (DSCF5100).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_%22Le_Pont_Royal%22_on_Rue_de_la_Gare_in_Maubray_(DSCF5100).jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 74058,
+    "sha256": "ecfe403d3a4da69bdb0f8c402dad5977b430940dd9a48489c2e4029206a2d5c7",
+    "aesthetic_score": 11.4,
+    "image_path": "/images/restaurants/R059.jpg"
+  },
+  "R060": {
+    "restaurant_id": "R060",
+    "name": "Masala House 60",
+    "cuisine": "Biryani",
+    "city": "Chennai",
+    "source": "Category:Quality_images_of_restaurants",
+    "title": "File:Corfu Doukades R01.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Corfu_Doukades_R01.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 128680,
+    "sha256": "ef92d5459cf3394b624ef2915ab4a5ad9b6f928434ac42fd6c76ac1ea455679f",
+    "aesthetic_score": -15.4,
+    "image_path": "/images/restaurants/R060.jpg"
+  },
+  "R061": {
+    "restaurant_id": "R061",
+    "name": "Royal Darbar 61",
+    "cuisine": "Street Food",
+    "city": "Bengaluru",
+    "source": "Category:Quality_images_of_restaurants",
+    "title": "File:Corfu Pelekas R01.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Corfu_Pelekas_R01.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 119378,
+    "sha256": "ddb87b2faca97ba1e8038e5bf255ffd0742f1c47b8f59763bc84d650ee1a26f5",
+    "aesthetic_score": -3.1,
+    "image_path": "/images/restaurants/R061.jpg"
+  },
+  "R062": {
+    "restaurant_id": "R062",
+    "name": "Dragon Point 62",
+    "cuisine": "Healthy",
+    "city": "Mumbai",
+    "source": "Category:Quality_images_of_restaurants",
+    "title": "File:Donatos Corp Headquarters 1.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Donatos_Corp_Headquarters_1.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 65188,
+    "sha256": "ee5984e885d4c7b9bdb138cd048c84ab5496154250491ab65d2d7f1685d094ad",
+    "aesthetic_score": -4.9,
+    "image_path": "/images/restaurants/R062.jpg"
+  },
+  "R063": {
+    "restaurant_id": "R063",
+    "name": "Tiffin Darbar 63",
+    "cuisine": "Desserts",
+    "city": "Delhi",
+    "source": "Category:Quality_images_of_restaurants",
+    "title": "File:El Caf\u00e9 de Rosita, Bogot\u00e1.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:El_Caf%C3%A9_de_Rosita,_Bogot%C3%A1.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 79323,
+    "sha256": "57ced66a73dabe13987a5fcee92c7283f98dec39743dbdd7d60140d028649e8d",
+    "aesthetic_score": 8.1,
+    "image_path": "/images/restaurants/R063.jpg"
+  },
+  "R064": {
+    "restaurant_id": "R064",
+    "name": "Spice House 64",
+    "cuisine": "South Indian",
+    "city": "Hyderabad",
+    "source": "Category:Quality_images_of_restaurants",
+    "title": "File:El Confort De La Delicia, San Agust\u00edn, Colombia.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:El_Confort_De_La_Delicia,_San_Agust%C3%ADn,_Colombia.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 106966,
+    "sha256": "8aff7da6f5c67842528165e09f052a556245898f233d1555182928b9fcfb723a",
+    "aesthetic_score": -5.7,
+    "image_path": "/images/restaurants/R064.jpg"
+  },
+  "R065": {
+    "restaurant_id": "R065",
+    "name": "Desi Darbar 65",
+    "cuisine": "North Indian",
+    "city": "Pune",
+    "source": "Category:Quality_images_of_restaurants",
+    "title": "File:Gonten Restaurant Krone.JPG",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Gonten_Restaurant_Krone.JPG",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 113521,
+    "sha256": "0e04d32c52a4f54aaf300ed73ac8501edb3895ee30a415f2f3447155387ea532",
+    "aesthetic_score": 4.0,
+    "image_path": "/images/restaurants/R065.jpg"
+  },
+  "R066": {
+    "restaurant_id": "R066",
+    "name": "Dragon Hub 66",
+    "cuisine": "South Indian",
+    "city": "Chennai",
+    "source": "Category:Quality_images_of_restaurants",
+    "title": "File:Il-Fortizza, Sliema, isla de Malta, Malta, 2021-08-24, DD 10.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Il-Fortizza,_Sliema,_isla_de_Malta,_Malta,_2021-08-24,_DD_10.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 92430,
+    "sha256": "ada02d3e6c0366f115097ef3a38cd0d734811e2f7b40116c8b9de7415e113a52",
+    "aesthetic_score": -8.0,
+    "image_path": "/images/restaurants/R066.jpg"
+  },
+  "R067": {
+    "restaurant_id": "R067",
+    "name": "Dragon Hub 67",
+    "cuisine": "Chinese",
+    "city": "Bengaluru",
+    "source": "Category:Quality_images_of_restaurants",
+    "title": "File:Interior of a hut with straw roof in a coffee restaurant near Li Phi Falls - Don Khon - Laos.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Interior_of_a_hut_with_straw_roof_in_a_coffee_restaurant_near_Li_Phi_Falls_-_Don_Khon_-_Laos.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 126125,
+    "sha256": "d30221b29f9c2d2c3bb5f234184e1b5446eea082d89b4eab7eab9d049e77e388",
+    "aesthetic_score": -36.8,
+    "image_path": "/images/restaurants/R067.jpg"
+  },
+  "R068": {
+    "restaurant_id": "R068",
+    "name": "Masala Cafe 68",
+    "cuisine": "Biryani",
+    "city": "Mumbai",
+    "source": "Category:Quality_images_of_restaurants",
+    "title": "File:Kluang - Hailam Toast kopitiam May 2024.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Kluang_-_Hailam_Toast_kopitiam_May_2024.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 106412,
+    "sha256": "f43e233b8b5b6db0a54f3f8084db3045db4aa82d71999e2dce77a94eb40025f6",
+    "aesthetic_score": -1.2,
+    "image_path": "/images/restaurants/R068.jpg"
+  },
+  "R069": {
+    "restaurant_id": "R069",
+    "name": "Dragon Kitchen 69",
+    "cuisine": "Street Food",
+    "city": "Delhi",
+    "source": "Category:Quality_images_of_restaurants",
+    "title": "File:Kranjska Gora Podkoren Gostilna Vitranc 10072015 5744.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Kranjska_Gora_Podkoren_Gostilna_Vitranc_10072015_5744.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 84820,
+    "sha256": "e4d55d295e0efbd96be258c45c8e880fe395b860ecac2ec2f49655ba47129b87",
+    "aesthetic_score": -10.1,
+    "image_path": "/images/restaurants/R069.jpg"
+  },
+  "R070": {
+    "restaurant_id": "R070",
+    "name": "Biryani Hub 70",
+    "cuisine": "Healthy",
+    "city": "Hyderabad",
+    "source": "Category:Quality_images_of_restaurants",
+    "title": "File:Kranjska Gora Podkoren Hotel Vitranc 10072015 5747.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Kranjska_Gora_Podkoren_Hotel_Vitranc_10072015_5747.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 118853,
+    "sha256": "5a00d6373f7408028a36b8ac8c8be18b31866c462dcb4e5ae69adaf135781c9f",
+    "aesthetic_score": 15.9,
+    "image_path": "/images/restaurants/R070.jpg"
+  },
+  "R071": {
+    "restaurant_id": "R071",
+    "name": "Tiffin Cafe 71",
+    "cuisine": "South Indian",
+    "city": "Pune",
+    "source": "Category:Quality_images_of_restaurants",
+    "title": "File:Mes\u00f3n Casa Diego, Gav\u00edn, Huesca, Espa\u00f1a, 2015-01-07, DD 03.JPG",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mes%C3%B3n_Casa_Diego,_Gav%C3%ADn,_Huesca,_Espa%C3%B1a,_2015-01-07,_DD_03.JPG",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 95548,
+    "sha256": "7cd20549940057c278f7c1004b68bd27f3bb6e4b861bc4c596a6494bd3238dec",
+    "aesthetic_score": -15.8,
+    "image_path": "/images/restaurants/R071.jpg"
+  },
+  "R072": {
+    "restaurant_id": "R072",
+    "name": "Biryani Cafe 72",
+    "cuisine": "Seafood",
+    "city": "Chennai",
+    "source": "Category:Quality_images_of_restaurants",
+    "title": "File:Phuket Cafe, Portland, Oregon, 2025.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Phuket_Cafe,_Portland,_Oregon,_2025.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 115726,
+    "sha256": "9761bfd46bd1217bdfc5097aa40d0c5608cdc84820ea9cb1ec2e9db81b39ef72",
+    "aesthetic_score": -17.4,
+    "image_path": "/images/restaurants/R072.jpg"
+  },
+  "R074": {
+    "restaurant_id": "R074",
+    "name": "Desi Kitchen 74",
+    "cuisine": "South Indian",
+    "city": "Mumbai",
+    "source": "Category:Quality_images_of_restaurants",
+    "title": "File:Restaurant Mirador del Magdalena, Colombia.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Restaurant_Mirador_del_Magdalena,_Colombia.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 97588,
+    "sha256": "13266c60e0c0e73c0bfa3aa5df0c8714de33aff00ed78bf372a9303196bec5a7",
+    "aesthetic_score": 9.0,
+    "image_path": "/images/restaurants/R074.jpg"
+  },
+  "R075": {
+    "restaurant_id": "R075",
+    "name": "Coastal Corner 75",
+    "cuisine": "Chinese",
+    "city": "Delhi",
+    "source": "Category:Quality_images_of_restaurants",
+    "title": "File:Restaurant Vista Linda, Eucador.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Restaurant_Vista_Linda,_Eucador.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 60795,
+    "sha256": "db5fd992df49e0ece772756da22550b718615abb547ae8caf14c9c88ad4f927a",
+    "aesthetic_score": -5.6,
+    "image_path": "/images/restaurants/R075.jpg"
+  },
+  "R076": {
+    "restaurant_id": "R076",
+    "name": "Tiffin Express 76",
+    "cuisine": "Biryani",
+    "city": "Hyderabad",
+    "source": "Category:Quality_images_of_restaurants",
+    "title": "File:Restaurant Yoseokgung.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Restaurant_Yoseokgung.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 134407,
+    "sha256": "96d5c202a4ec4eba12ebc05aba13d05a25a31831f56ffdee44b13ba70c5ca01c",
+    "aesthetic_score": 1.6,
+    "image_path": "/images/restaurants/R076.jpg"
+  },
+  "R077": {
+    "restaurant_id": "R077",
+    "name": "Green Cafe 77",
+    "cuisine": "Street Food",
+    "city": "Pune",
+    "source": "Category:Quality_images_of_restaurants",
+    "title": "File:Ruth's in Florence.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ruth%27s_in_Florence.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 118186,
+    "sha256": "810347007e8f7cd5c8098f964c7ed9c6f716911f4b25c5f50f034cfe866c40f4",
+    "aesthetic_score": 10.8,
+    "image_path": "/images/restaurants/R077.jpg"
+  },
+  "R078": {
+    "restaurant_id": "R078",
+    "name": "Tadka Junction 78",
+    "cuisine": "North Indian",
+    "city": "Chennai",
+    "source": "Category:Quality_images_of_restaurants",
+    "title": "File:Santes restaurant l'escale.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Santes_restaurant_l%27escale.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 151572,
+    "sha256": "06ab181252fa74b7cae9e0550c7c40d60bfdcf14e3a3d8c0adf166ac63e16d66",
+    "aesthetic_score": -26.6,
+    "image_path": "/images/restaurants/R078.jpg"
+  },
+  "R079": {
+    "restaurant_id": "R079",
+    "name": "Spice Kitchen 79",
+    "cuisine": "Desserts",
+    "city": "Bengaluru",
+    "source": "Category:Quality_images_of_restaurants",
+    "title": "File:Singapore (SG), Prima Tower -- 2019 -- 4709.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Singapore_(SG),_Prima_Tower_--_2019_--_4709.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 134538,
+    "sha256": "3664a978dc06bb4a20fdc1942ecc1396270759f56aafdca3bdb6952ee1a2b627",
+    "aesthetic_score": -35.2,
+    "image_path": "/images/restaurants/R079.jpg"
+  },
+  "R080": {
+    "restaurant_id": "R080",
+    "name": "Sweet Point 80",
+    "cuisine": "Seafood",
+    "city": "Mumbai",
+    "source": "Category:Quality_images_of_restaurants",
+    "title": "File:Strukturen am Wasser 003 2017 11 16.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Strukturen_am_Wasser_003_2017_11_16.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 116902,
+    "sha256": "9c9c40a7eb59b39851872d3d78c312936c89bec79b942ed922d57dc478c8ab95",
+    "aesthetic_score": -22.2,
+    "image_path": "/images/restaurants/R080.jpg"
+  },
+  "R081": {
+    "restaurant_id": "R081",
+    "name": "Sweet Kitchen 81",
+    "cuisine": "North Indian",
+    "city": "Delhi",
+    "source": "Category:Quality_images_of_restaurants",
+    "title": "File:Tasquinha Rebelo restaurant in Campanh\u00e3 (DSC05456).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tasquinha_Rebelo_restaurant_in_Campanh%C3%A3_(DSC05456).jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 101339,
+    "sha256": "7e9e31917e81c0505422fad316719de0e9124f776693acad4f3eac0bb2a84468",
+    "aesthetic_score": 6.7,
+    "image_path": "/images/restaurants/R081.jpg"
+  },
+  "R082": {
+    "restaurant_id": "R082",
+    "name": "Green Hub 82",
+    "cuisine": "South Indian",
+    "city": "Hyderabad",
+    "source": "Category:Quality_images_of_restaurants",
+    "title": "File:Vanha Viilatehdas by Vantaankoski rapids in Viinikkala, Vantaa, Finland, 2021 April.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Vanha_Viilatehdas_by_Vantaankoski_rapids_in_Viinikkala,_Vantaa,_Finland,_2021_April.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 104162,
+    "sha256": "62f7aae618d0dd83b138d2cf7abc0b13c796015a0fd0d9e9615a6cf05b2333ee",
+    "aesthetic_score": 9.0,
+    "image_path": "/images/restaurants/R082.jpg"
+  },
+  "R083": {
+    "restaurant_id": "R083",
+    "name": "Dragon Point 83",
+    "cuisine": "Chinese",
+    "city": "Pune",
+    "source": "Category:Quality_images_of_restaurants",
+    "title": "File:Verlinghem estaminet parent.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Verlinghem_estaminet_parent.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 91985,
+    "sha256": "3788b16eae4d56108e7ee4aa409d8abb99901773d7da92c77b149aadbd228305",
+    "aesthetic_score": -7.7,
+    "image_path": "/images/restaurants/R083.jpg"
+  },
+  "R084": {
+    "restaurant_id": "R084",
+    "name": "Tadka Point 84",
+    "cuisine": "Biryani",
+    "city": "Chennai",
+    "source": "Category:Quality_images_of_restaurants",
+    "title": "File:\u0386\u03bd\u03c9 \u03a0\u03b9\u03ac\u03c4\u03c3\u03b1 \u03a3\u03b5\u03c1\u03af\u03c6\u03bf\u03c5 9406.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%CE%86%CE%BD%CF%89_%CE%A0%CE%B9%CE%AC%CF%84%CF%83%CE%B1_%CE%A3%CE%B5%CF%81%CE%AF%CF%86%CE%BF%CF%85_9406.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 90594,
+    "sha256": "3ba41ea96cd78f2d6e29d6f10b5dd1e8c1b90082c59e9a295480f00eee6b3bf5",
+    "aesthetic_score": 12.1,
+    "image_path": "/images/restaurants/R084.jpg"
+  },
+  "R085": {
+    "restaurant_id": "R085",
+    "name": "Sweet Corner 85",
+    "cuisine": "South Indian",
+    "city": "Bengaluru",
+    "source": "Category:Quality_images_of_restaurants",
+    "title": "File:\u03a0\u03bb\u03ac\u03ba\u03b1 6166.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%CE%A0%CE%BB%CE%AC%CE%BA%CE%B1_6166.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 131152,
+    "sha256": "34967d266caf30df7a9a8afbad9fd4c4f494f688d8a6d43a54864517f100cab1",
+    "aesthetic_score": -9.9,
+    "image_path": "/images/restaurants/R085.jpg"
+  },
+  "R086": {
+    "restaurant_id": "R086",
+    "name": "Tadka Co 86",
+    "cuisine": "Healthy",
+    "city": "Mumbai",
+    "source": "Category:Quality_images_of_restaurants",
+    "title": "File:\u03a0\u03bb\u03b1\u03c4\u03b5\u03af\u03b1 \u0386\u03bd\u03c9 \u03a7\u03ce\u03c1\u03b1\u03c2 \u03a3\u03b5\u03c1\u03af\u03c6\u03bf\u03c5 9409.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%CE%A0%CE%BB%CE%B1%CF%84%CE%B5%CE%AF%CE%B1_%CE%86%CE%BD%CF%89_%CE%A7%CF%8E%CF%81%CE%B1%CF%82_%CE%A3%CE%B5%CF%81%CE%AF%CF%86%CE%BF%CF%85_9409.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 96764,
+    "sha256": "22c8e359ace5984d02a2800e90054e3eac2b2424facd147ba63ce984a19084b3",
+    "aesthetic_score": -4.4,
+    "image_path": "/images/restaurants/R086.jpg"
+  },
+  "R087": {
+    "restaurant_id": "R087",
+    "name": "Dosa Co 87",
+    "cuisine": "Desserts",
+    "city": "Delhi",
+    "source": "Category:Interiors_of_bakeries",
+    "title": "File:'Mokoko Bakery' - geograph.org.uk - 8368137.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%27Mokoko_Bakery%27_-_geograph.org.uk_-_8368137.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 110074,
+    "sha256": "9ae301851b497affe2751d5cba7d9ab1c695fa776b744b80d8b4e635c3eb03d4",
+    "aesthetic_score": -31.2,
+    "image_path": "/images/restaurants/R087.jpg"
+  },
+  "R088": {
+    "restaurant_id": "R088",
+    "name": "Masala Express 88",
+    "cuisine": "Seafood",
+    "city": "Hyderabad",
+    "source": "Category:Interiors_of_restaurants",
+    "title": "File:'t Aygems Cafeetje - binnen (Q134888692).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%27t_Aygems_Cafeetje_-_binnen_(Q134888692).jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 86582,
+    "sha256": "2ccc17617df9613adc57231be7d2bce80213f2c93035b980329f304bb9efd078",
+    "aesthetic_score": 0.5,
+    "image_path": "/images/restaurants/R088.jpg"
+  },
+  "R089": {
+    "restaurant_id": "R089",
+    "name": "Spice Express 89",
+    "cuisine": "North Indian",
+    "city": "Pune",
+    "source": "Category:Interiors_of_restaurants",
+    "title": "File:'t Aygems Cafeetje - binnen 2 (Q134888692).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%27t_Aygems_Cafeetje_-_binnen_2_(Q134888692).jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 91131,
+    "sha256": "64d88004fe611621e5d034ce733444e3986bd84cc17984143100974c90c81da2",
+    "aesthetic_score": 9.2,
+    "image_path": "/images/restaurants/R089.jpg"
+  },
+  "R090": {
+    "restaurant_id": "R090",
+    "name": "Tiffin Junction 90",
+    "cuisine": "South Indian",
+    "city": "Chennai",
+    "source": "Category:Interiors_of_restaurants",
+    "title": "File:'t Aygems Cafeetje - binnen 3 (Q134888692).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%27t_Aygems_Cafeetje_-_binnen_3_(Q134888692).jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 67907,
+    "sha256": "ea78b70c1299a4e2b6b64b6d2b30be343994f07a42db756052e86ccb66d763ae",
+    "aesthetic_score": 8.4,
+    "image_path": "/images/restaurants/R090.jpg"
+  },
+  "R091": {
+    "restaurant_id": "R091",
+    "name": "Sweet Junction 91",
+    "cuisine": "Chinese",
+    "city": "Bengaluru",
+    "source": "Category:Interiors_of_restaurants",
+    "title": "File:'t Aygems Cafeetje - binnen 5 (Q134888692.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%27t_Aygems_Cafeetje_-_binnen_5_(Q134888692.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 79165,
+    "sha256": "c2267650d9593ea7261d9ccc9557ed4ad94e5752533d5c4c0d5c25825c7d08e6",
+    "aesthetic_score": -1.1,
+    "image_path": "/images/restaurants/R091.jpg"
+  },
+  "R092": {
+    "restaurant_id": "R092",
+    "name": "Chaat Darbar 92",
+    "cuisine": "Chinese",
+    "city": "Mumbai",
+    "source": "Category:Interiors_of_bakeries",
+    "title": "File:2014 Tresen Brot und Stulle Rindermarkthalle.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:2014_Tresen_Brot_und_Stulle_Rindermarkthalle.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 105302,
+    "sha256": "2df9159d033cbe3c9cee2c19ca1cea1d872338c3bdd8c24bb58a09192031a728",
+    "aesthetic_score": -15.7,
+    "image_path": "/images/restaurants/R092.jpg"
+  },
+  "R093": {
+    "restaurant_id": "R093",
+    "name": "Biryani Express 93",
+    "cuisine": "Street Food",
+    "city": "Delhi",
+    "source": "Category:Interiors_of_bakeries",
+    "title": "File:20200916 070927 September 2020 in \u0141\u00f3d\u017a.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:20200916_070927_September_2020_in_%C5%81%C3%B3d%C5%BA.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 129695,
+    "sha256": "9b108d81d680f77034baecb4b3bf48eab2abe98bb648d6f714a84219ac46ea62",
+    "aesthetic_score": -23.1,
+    "image_path": "/images/restaurants/R093.jpg"
+  },
+  "R094": {
+    "restaurant_id": "R094",
+    "name": "Spice House 94",
+    "cuisine": "Healthy",
+    "city": "Hyderabad",
+    "source": "Category:Interiors_of_bakeries",
+    "title": "File:500px photo (30184359).jpeg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:500px_photo_(30184359).jpeg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 97779,
+    "sha256": "1127cfd89af30a79596dbc6c671c9a14b514c82eedb779304f92055dac652bfa",
+    "aesthetic_score": -1.6,
+    "image_path": "/images/restaurants/R094.jpg"
+  },
+  "R095": {
+    "restaurant_id": "R095",
+    "name": "Urban Express 95",
+    "cuisine": "Desserts",
+    "city": "Pune",
+    "source": "Category:Interiors_of_restaurants",
+    "title": "File:Al Fanar Restaurant.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Al_Fanar_Restaurant.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 116743,
+    "sha256": "9119420dfba4e150cc0caa0c64faa04ee374f4ec67b52b9635e5c1c059f0d1cd",
+    "aesthetic_score": -57.2,
+    "image_path": "/images/restaurants/R095.jpg"
+  },
+  "R096": {
+    "restaurant_id": "R096",
+    "name": "Biryani Hub 96",
+    "cuisine": "Seafood",
+    "city": "Chennai",
+    "source": "Category:Caf\u00e9s_in_India",
+    "title": "File:Aleksandr Zykov MoonPeak Cafe.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Aleksandr_Zykov_MoonPeak_Cafe.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 74838,
+    "sha256": "a4be3743ab95f6015675dafb648b78706a955686f7673175062ded8c46931abf",
+    "aesthetic_score": -37.2,
+    "image_path": "/images/restaurants/R096.jpg"
+  },
+  "R097": {
+    "restaurant_id": "R097",
+    "name": "Dosa Junction 97",
+    "cuisine": "North Indian",
+    "city": "Bengaluru",
+    "source": "Category:Interiors_of_restaurants",
+    "title": "File:Alex Jones 2014-11-23 (Unsplash).jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Alex_Jones_2014-11-23_(Unsplash).jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 46155,
+    "sha256": "4c53d064d02d4b5c33c0e3c3b95492b0e4294b2bc330c9ae3600a889118078ca",
+    "aesthetic_score": -5.6,
+    "image_path": "/images/restaurants/R097.jpg"
+  },
+  "R098": {
+    "restaurant_id": "R098",
+    "name": "Dosa Junction 98",
+    "cuisine": "South Indian",
+    "city": "Mumbai",
+    "source": "Category:Interiors_of_bakeries",
+    "title": "File:Alliansen 2010-08-25 003.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Alliansen_2010-08-25_003.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 99230,
+    "sha256": "794c4403c774fa0517d4a8c1d2206b2e8d5e6e211cb0fbe8065da9e3c4cc586c",
+    "aesthetic_score": -7.2,
+    "image_path": "/images/restaurants/R098.jpg"
+  },
+  "R099": {
+    "restaurant_id": "R099",
+    "name": "Coastal Co 99",
+    "cuisine": "Seafood",
+    "city": "Delhi",
+    "source": "Category:Interiors_of_bakeries",
+    "title": "File:Angel's factory store 2.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Angel%27s_factory_store_2.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 114288,
+    "sha256": "91073ce61ee6cfda127d21d6bc69e242f2eb9fa7770f93bb0ae97076edf108a1",
+    "aesthetic_score": 4.1,
+    "image_path": "/images/restaurants/R099.jpg"
+  },
+  "R100": {
+    "restaurant_id": "R100",
+    "name": "Masala Point 100",
+    "cuisine": "Biryani",
+    "city": "Hyderabad",
+    "source": "Category:Interiors_of_restaurants",
+    "title": "File:Appatam et pr\u00e9au.JPG",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Appatam_et_pr%C3%A9au.JPG",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 107469,
+    "sha256": "266f52325ca8227cc5091282a3c8a53351f832ebfe1c6d3b91874e17a7100500",
+    "aesthetic_score": -2.5,
+    "image_path": "/images/restaurants/R100.jpg"
+  },
+  "R101": {
+    "restaurant_id": "R101",
+    "name": "Dosa Darbar 101",
+    "cuisine": "Street Food",
+    "city": "Pune",
+    "source": "Category:Caf\u00e9s_in_India",
+    "title": "File:BOMBMAN, Cafe Coffee talk in McLeod Ganj.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:BOMBMAN,_Cafe_Coffee_talk_in_McLeod_Ganj.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 112842,
+    "sha256": "657302280b973c21f9088dd25bed4aad900e18eb3e397dea65bbe619af8643ec",
+    "aesthetic_score": 13.2,
+    "image_path": "/images/restaurants/R101.jpg"
+  },
+  "R102": {
+    "restaurant_id": "R102",
+    "name": "Coastal Express 102",
+    "cuisine": "Healthy",
+    "city": "Chennai",
+    "source": "Category:Interiors_of_bakeries",
+    "title": "File:Backformen in B\u00e4ckerei DSCF3167.JPG",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Backformen_in_B%C3%A4ckerei_DSCF3167.JPG",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 140083,
+    "sha256": "23f8d647e9782f348307b0cd1098e1af432d49eaa3523f8b19fafaf64662b1c7",
+    "aesthetic_score": -4.0,
+    "image_path": "/images/restaurants/R102.jpg"
+  },
+  "R103": {
+    "restaurant_id": "R103",
+    "name": "Green Cafe 103",
+    "cuisine": "Desserts",
+    "city": "Bengaluru",
+    "source": "Category:Interiors_of_bakeries",
+    "title": "File:Bakery sales counter in Paris.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bakery_sales_counter_in_Paris.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 84890,
+    "sha256": "034aac4b57700932db297800f3f9e94aaae92f04cf788093196d2e05d72e0232",
+    "aesthetic_score": -20.6,
+    "image_path": "/images/restaurants/R103.jpg"
+  },
+  "R104": {
+    "restaurant_id": "R104",
+    "name": "Chaat Express 104",
+    "cuisine": "Seafood",
+    "city": "Mumbai",
+    "source": "Category:Interiors_of_restaurants",
+    "title": "File:Ba\u00e9 chopp02.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ba%C3%A9_chopp02.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 99987,
+    "sha256": "11487c2dc084e7181e0506526034d55a0ec30f32d43692562ef36fd2236e1383",
+    "aesthetic_score": -32.6,
+    "image_path": "/images/restaurants/R104.jpg"
+  },
+  "R105": {
+    "restaurant_id": "R105",
+    "name": "Spice Junction 105",
+    "cuisine": "North Indian",
+    "city": "Delhi",
+    "source": "Category:Interiors_of_restaurants",
+    "title": "File:BlackOut Shay Ben Efraim.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:BlackOut_Shay_Ben_Efraim.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 78716,
+    "sha256": "b9982e8cbfa124d5a2761845e7affdfcb90bc77b65646ad7d91bf1d7396977c3",
+    "aesthetic_score": 1.6,
+    "image_path": "/images/restaurants/R105.jpg"
+  },
+  "R106": {
+    "restaurant_id": "R106",
+    "name": "Tadka House 106",
+    "cuisine": "Healthy",
+    "city": "Hyderabad",
+    "source": "Category:Interiors_of_restaurants",
+    "title": "File:Browns Social House interior - Tofino Canada 2026.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Browns_Social_House_interior_-_Tofino_Canada_2026.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 134393,
+    "sha256": "6bc39a3a655cee3e524492b7e1eb3ccd3cd8a278500920b90e0e91b53969c669",
+    "aesthetic_score": -20.0,
+    "image_path": "/images/restaurants/R106.jpg"
+  },
+  "R107": {
+    "restaurant_id": "R107",
+    "name": "Masala Express 107",
+    "cuisine": "Chinese",
+    "city": "Pune",
+    "source": "Category:Interiors_of_bakeries",
+    "title": "File:B\u00e4ckerei Graf 2018.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:B%C3%A4ckerei_Graf_2018.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 115465,
+    "sha256": "31e72a431f139c4d59f07df64184e9d9c0bcf0f8b96815cd1159a632e612c3f9",
+    "aesthetic_score": -39.0,
+    "image_path": "/images/restaurants/R107.jpg"
+  },
+  "R108": {
+    "restaurant_id": "R108",
+    "name": "Grill Darbar 108",
+    "cuisine": "Biryani",
+    "city": "Chennai",
+    "source": "Category:Caf\u00e9s_in_India",
+    "title": "File:Cafe coffee day cyber hub phase 3.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cafe_coffee_day_cyber_hub_phase_3.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 92666,
+    "sha256": "796c63da8286df4faa0ac0c39a04891cbb7725ef1763343e485a82e33ababed8",
+    "aesthetic_score": -24.2,
+    "image_path": "/images/restaurants/R108.jpg"
+  },
+  "R110": {
+    "restaurant_id": "R110",
+    "name": "Urban Darbar 110",
+    "cuisine": "Healthy",
+    "city": "Mumbai",
+    "source": "Category:Caf\u00e9s_in_India",
+    "title": "File:Canara Coffee House.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Canara_Coffee_House.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 104522,
+    "sha256": "4d7c97234c351100ea12dc6216f3e01746f9ae4e5e5d9a6beeec681a9ceeb083",
+    "aesthetic_score": -2.6,
+    "image_path": "/images/restaurants/R110.jpg"
+  },
+  "R111": {
+    "restaurant_id": "R111",
+    "name": "Sweet Co 111",
+    "cuisine": "Desserts",
+    "city": "Delhi",
+    "source": "Category:Interiors_of_bakeries",
+    "title": "File:Chinese New Year Seattle 2009 - 21A.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Chinese_New_Year_Seattle_2009_-_21A.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 68650,
+    "sha256": "c8f4dc3ecac1f55a19909a11ba74658c89f3613370f38818d52a5d19afbced95",
+    "aesthetic_score": -30.6,
+    "image_path": "/images/restaurants/R111.jpg"
+  },
+  "R112": {
+    "restaurant_id": "R112",
+    "name": "Coastal Corner 112",
+    "cuisine": "Seafood",
+    "city": "Hyderabad",
+    "source": "Category:Interiors_of_bakeries",
+    "title": "File:Chinese bakery eastsection.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Chinese_bakery_eastsection.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 85996,
+    "sha256": "4dbd25a2d1a0a5cc15bf081af77bed243c75a2b2802deb895cde8cbc0b9c6d3a",
+    "aesthetic_score": -29.9,
+    "image_path": "/images/restaurants/R112.jpg"
+  },
+  "R113": {
+    "restaurant_id": "R113",
+    "name": "Coastal Kitchen 113",
+    "cuisine": "North Indian",
+    "city": "Pune",
+    "source": "Category:Interiors_of_bakeries",
+    "title": "File:Chinese bakery westsection.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Chinese_bakery_westsection.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 124408,
+    "sha256": "dbb015c20558045cab642cd1693c8e907878ed412a3b3d5f6480520f760604f0",
+    "aesthetic_score": 7.2,
+    "image_path": "/images/restaurants/R113.jpg"
+  },
+  "R114": {
+    "restaurant_id": "R114",
+    "name": "Coastal Point 114",
+    "cuisine": "South Indian",
+    "city": "Chennai",
+    "source": "Category:Caf\u00e9s_in_India",
+    "title": "File:Coffee-shop-in-Kalpeni-Island-Lakshadweep.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Coffee-shop-in-Kalpeni-Island-Lakshadweep.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 84956,
+    "sha256": "d0ed58e68cf6622ab872fdc539303fee865a83a9971b8eb565407677c66350f0",
+    "aesthetic_score": 8.5,
+    "image_path": "/images/restaurants/R114.jpg"
+  },
+  "R115": {
+    "restaurant_id": "R115",
+    "name": "Urban Point 115",
+    "cuisine": "Chinese",
+    "city": "Bengaluru",
+    "source": "Category:Caf\u00e9s_in_India",
+    "title": "File:CoffeeDayOutlet.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:CoffeeDayOutlet.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 49661,
+    "sha256": "4a52874f29791498f2a6a5cf4a669f3415d8fe25c9612c576a9369b171a03c2a",
+    "aesthetic_score": 1.9,
+    "image_path": "/images/restaurants/R115.jpg"
+  },
+  "R116": {
+    "restaurant_id": "R116",
+    "name": "Tiffin Co 116",
+    "cuisine": "Biryani",
+    "city": "Mumbai",
+    "source": "Category:Interiors_of_bakeries",
+    "title": "File:Dong Tam Bakery DN.JPG",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Dong_Tam_Bakery_DN.JPG",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 76296,
+    "sha256": "68206a67c869b18e064a048a5a613f429569e17623e1a67936292ff75ed6f488",
+    "aesthetic_score": -26.9,
+    "image_path": "/images/restaurants/R116.jpg"
+  },
+  "R117": {
+    "restaurant_id": "R117",
+    "name": "Dragon Corner 117",
+    "cuisine": "Street Food",
+    "city": "Delhi",
+    "source": "Category:Interiors_of_bakeries",
+    "title": "File:Donut Dip, West Springfield, MA (interior) - April 2024.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Donut_Dip,_West_Springfield,_MA_(interior)_-_April_2024.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 122654,
+    "sha256": "9ba8e42dae88c194858368cfcc39d6765e0c6837a859966147bfdfb1695e39a7",
+    "aesthetic_score": -4.9,
+    "image_path": "/images/restaurants/R117.jpg"
+  },
+  "R118": {
+    "restaurant_id": "R118",
+    "name": "Biryani Corner 118",
+    "cuisine": "Healthy",
+    "city": "Hyderabad",
+    "source": "Category:Interiors_of_restaurants",
+    "title": "File:EeTBAR WAGENOORD.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:EeTBAR_WAGENOORD.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 112229,
+    "sha256": "f74ec2dc7253f847d0efde1cf72c60aa42b1feb46f0eb5d4eecdaa63f08ee3a9",
+    "aesthetic_score": 7.9,
+    "image_path": "/images/restaurants/R118.jpg"
+  },
+  "R119": {
+    "restaurant_id": "R119",
+    "name": "Urban Kitchen 119",
+    "cuisine": "Desserts",
+    "city": "Pune",
+    "source": "Category:Interiors_of_restaurants",
+    "title": "File:February 2024, Seattle, WA - 131.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:February_2024,_Seattle,_WA_-_131.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 101755,
+    "sha256": "650897e3c09c76476c16b42641413def5142a818a7d5155d48786b001ec709ce",
+    "aesthetic_score": -34.8,
+    "image_path": "/images/restaurants/R119.jpg"
+  },
+  "R120": {
+    "restaurant_id": "R120",
+    "name": "Urban Point 120",
+    "cuisine": "Chinese",
+    "city": "Chennai",
+    "source": "Category:Interiors_of_restaurants",
+    "title": "File:Ground 03 rev02.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ground_03_rev02.jpg",
+    "size": [
+      800,
+      450
+    ],
+    "bytes": 98565,
+    "sha256": "ea7e33df86c6775166e093c38ea73d871997a1a3b7a00d467c94d9e8b61def3f",
+    "aesthetic_score": -3.9,
+    "image_path": "/images/restaurants/R120.jpg"
+  }
+}

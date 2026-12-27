@@ -1,0 +1,962 @@
+[
+  {
+    "id": "R001",
+    "name": "Chaat Hub 1",
+    "city": "Bengaluru",
+    "cuisine": "South Indian",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of sunlit street-level restaurant storefront facade with large arched glass windows, clean stone signage wall without text, and potted olive trees, for an upscale South Indian establishment in Bengaluru, India (stylish contemporary boutique hospitality atmosphere). Design direction: subtle South Indian heritage aesthetic with Athangudi-inspired muted tiles, dark teakwood accents, brass uruli centerpiece, and indoor palm fronds. Lighting: soft natural morning daylight streaming through tall windows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R002",
+    "name": "Dosa Express 2",
+    "city": "Mumbai",
+    "cuisine": "South Indian",
+    "price_band": 3,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of calm veranda-style restaurant dining area with louvered wooden shutters, natural rattan seating, and soft dappled daylight, for an upscale South Indian establishment in Mumbai, India (upscale refined dining room atmosphere with elevated materials). Design direction: contemporary Chennai minimalist dining aesthetic with cream limewash arches, carved wooden columns, copper water vessels, and soft sunlight. Lighting: golden-hour gentle natural light balanced with subtle understated interior sconces. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R003",
+    "name": "Royal Point 3",
+    "city": "Delhi",
+    "cuisine": "Chinese",
+    "price_band": 1,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of airy minimalist main dining room interior with natural linen curtains, pale oak tables, and woven cane chairs, for an upscale Chinese establishment in Delhi, India (approachable, clean, airy casual-dining atmosphere). Design direction: minimalist Asian dining architecture with bamboo screen divider, bonsai centerpiece, charcoal plaster walls, and subtle warm architectural lighting. Lighting: golden-hour gentle natural light balanced with subtle understated interior sconces. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R004",
+    "name": "Royal Corner 4",
+    "city": "Hyderabad",
+    "cuisine": "Biryani",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of serene indoor courtyard dining space with skylight, indoor courtyard tree, limewash plaster walls, and terrazzo floor, for an upscale Biryani establishment in Hyderabad, India (stylish contemporary boutique hospitality atmosphere). Design direction: royal Deccan-inspired modern restaurant architecture with tall pointed arches, dark timber lattice screens, matte brass lanterns, and stone flooring. Lighting: refined neutral architectural lighting with soft warm highlights and realistic shadows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R005",
+    "name": "Tadka Junction 5",
+    "city": "Pune",
+    "cuisine": "Street Food",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of refined corner cafe and bistro interior with banquette seating, travertine tabletops, and soft morning window light, for an upscale Street Food establishment in Pune, India (stylish contemporary boutique hospitality atmosphere). Design direction: chic contemporary Indian bistro interior with warm terrazzo counter, mustard and cream accents, hanging greenery, and bright natural daylight. Lighting: soft natural morning daylight streaming through tall windows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R006",
+    "name": "Sweet House 6",
+    "city": "Chennai",
+    "cuisine": "Healthy",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of architectural double-height restaurant hall with exposed timber ceiling beams, pendant ceramic lamps, and generous spacing between tables, for an upscale Healthy establishment in Chennai, India (stylish contemporary boutique hospitality atmosphere). Design direction: airy sunlit conservatory cafe with glass roof, whitewashed brick, woven rattan chairs, fiddle-leaf fig trees, and serene natural light. Lighting: diffused bright overcast afternoon daylight with calm neutral tones. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R007",
+    "name": "Dosa Junction 7",
+    "city": "Bengaluru",
+    "cuisine": "Desserts",
+    "price_band": 3,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of calm veranda-style restaurant dining area with louvered wooden shutters, natural rattan seating, and soft dappled daylight, for an upscale Desserts establishment in Bengaluru, India (upscale refined dining room atmosphere with elevated materials). Design direction: refined European-inspired artisan patisserie and dessert cafe with curved pale-marble counter, soft cream boiserie walls, brass shelving, and morning sunlight. Lighting: golden-hour gentle natural light balanced with subtle understated interior sconces. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R008",
+    "name": "Dosa Cafe 8",
+    "city": "Mumbai",
+    "cuisine": "Street Food",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of sunlit street-level restaurant storefront facade with large arched glass windows, clean stone signage wall without text, and potted olive trees, for an upscale Street Food establishment in Mumbai, India (stylish contemporary boutique hospitality atmosphere). Design direction: modern boutique casual dining hall with clean tiled open counter, timber communal table, matte black pendant lights, and calm daylight ambience. Lighting: soft natural morning daylight streaming through tall windows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R009",
+    "name": "Dragon Express 9",
+    "city": "Delhi",
+    "cuisine": "North Indian",
+    "price_band": 3,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of bright contemporary counter-service cafe interior with curved terrazzo service bar, floating wooden shelves, and clean plaster walls, for an upscale North Indian establishment in Delhi, India (upscale refined dining room atmosphere with elevated materials). Design direction: timeless architectural Indian restaurant design with fluted limestone columns, warm walnut tables, terracotta planters, and balanced warm light. Lighting: soft natural morning daylight streaming through tall windows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R010",
+    "name": "Tiffin Hub 10",
+    "city": "Hyderabad",
+    "cuisine": "South Indian",
+    "price_band": 3,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of intimate upscale dining room with fluted glass partitions, curved dark-walnut booths, and subtle warm architectural lighting, for an upscale South Indian establishment in Hyderabad, India (upscale refined dining room atmosphere with elevated materials). Design direction: contemporary Chennai minimalist dining aesthetic with cream limewash arches, carved wooden columns, copper water vessels, and soft sunlight. Lighting: refined neutral architectural lighting with soft warm highlights and realistic shadows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R011",
+    "name": "Desi Darbar 11",
+    "city": "Pune",
+    "cuisine": "Chinese",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of serene indoor courtyard dining space with skylight, indoor courtyard tree, limewash plaster walls, and terrazzo floor, for an upscale Chinese establishment in Pune, India (stylish contemporary boutique hospitality atmosphere). Design direction: minimalist Asian dining architecture with bamboo screen divider, bonsai centerpiece, charcoal plaster walls, and subtle warm architectural lighting. Lighting: refined neutral architectural lighting with soft warm highlights and realistic shadows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R012",
+    "name": "Desi House 12",
+    "city": "Chennai",
+    "cuisine": "Biryani",
+    "price_band": 3,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of refined corner cafe and bistro interior with banquette seating, travertine tabletops, and soft morning window light, for an upscale Biryani establishment in Chennai, India (upscale refined dining room atmosphere with elevated materials). Design direction: royal Deccan-inspired modern restaurant architecture with tall pointed arches, dark timber lattice screens, matte brass lanterns, and stone flooring. Lighting: soft natural morning daylight streaming through tall windows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R013",
+    "name": "Spice Junction 13",
+    "city": "Bengaluru",
+    "cuisine": "Street Food",
+    "price_band": 3,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of modern heritage-inspired restaurant facade featuring warm terracotta brickwork, dark steel-framed windows, and lush entrance greenery, for an upscale Street Food establishment in Bengaluru, India (upscale refined dining room atmosphere with elevated materials). Design direction: modern boutique casual dining hall with clean tiled open counter, timber communal table, matte black pendant lights, and calm daylight ambience. Lighting: golden-hour gentle natural light balanced with subtle understated interior sconces. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R014",
+    "name": "Urban Kitchen 14",
+    "city": "Mumbai",
+    "cuisine": "Healthy",
+    "price_band": 1,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of calm veranda-style restaurant dining area with louvered wooden shutters, natural rattan seating, and soft dappled daylight, for an upscale Healthy establishment in Mumbai, India (approachable, clean, airy casual-dining atmosphere). Design direction: airy sunlit conservatory cafe with glass roof, whitewashed brick, woven rattan chairs, fiddle-leaf fig trees, and serene natural light. Lighting: golden-hour gentle natural light balanced with subtle understated interior sconces. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R015",
+    "name": "Spice Kitchen 15",
+    "city": "Delhi",
+    "cuisine": "Seafood",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of airy minimalist main dining room interior with natural linen curtains, pale oak tables, and woven cane chairs, for an upscale Seafood establishment in Delhi, India (stylish contemporary boutique hospitality atmosphere). Design direction: modern coastal oyster and seafood house with honed marble counter, soft sea-glass tile backsplash, warm oak beams, and calm sunlit interior. Lighting: golden-hour gentle natural light balanced with subtle understated interior sconces. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R016",
+    "name": "Spice Kitchen 16",
+    "city": "Hyderabad",
+    "cuisine": "Seafood",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of bright contemporary counter-service cafe interior with curved terrazzo service bar, floating wooden shelves, and clean plaster walls, for an upscale Seafood establishment in Hyderabad, India (stylish contemporary boutique hospitality atmosphere). Design direction: refined waterfront coastal dining pavilion with whitewashed arches, rope-woven armchairs, limestone flooring, and crisp natural daylight. Lighting: soft natural morning daylight streaming through tall windows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R017",
+    "name": "Masala Kitchen 17",
+    "city": "Pune",
+    "cuisine": "North Indian",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of sophisticated terrace dining pavilion with pergola shade, stone planters, lush ferns, and refined outdoor armchairs, for an upscale North Indian establishment in Pune, India (stylish contemporary boutique hospitality atmosphere). Design direction: timeless architectural Indian restaurant design with fluted limestone columns, warm walnut tables, terracotta planters, and balanced warm light. Lighting: diffused bright overcast afternoon daylight with calm neutral tones. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R018",
+    "name": "Masala Junction 18",
+    "city": "Chennai",
+    "cuisine": "South Indian",
+    "price_band": 3,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of bright contemporary counter-service cafe interior with curved terrazzo service bar, floating wooden shelves, and clean plaster walls, for an upscale South Indian establishment in Chennai, India (upscale refined dining room atmosphere with elevated materials). Design direction: contemporary Chennai minimalist dining aesthetic with cream limewash arches, carved wooden columns, copper water vessels, and soft sunlight. Lighting: soft natural morning daylight streaming through tall windows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R019",
+    "name": "Royal Co 19",
+    "city": "Bengaluru",
+    "cuisine": "Chinese",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of refined corner cafe and bistro interior with banquette seating, travertine tabletops, and soft morning window light, for an upscale Chinese establishment in Bengaluru, India (stylish contemporary boutique hospitality atmosphere). Design direction: minimalist Asian dining architecture with bamboo screen divider, bonsai centerpiece, charcoal plaster walls, and subtle warm architectural lighting. Lighting: soft natural morning daylight streaming through tall windows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R020",
+    "name": "Green House 20",
+    "city": "Mumbai",
+    "cuisine": "Biryani",
+    "price_band": 3,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of architectural double-height restaurant hall with exposed timber ceiling beams, pendant ceramic lamps, and generous spacing between tables, for an upscale Biryani establishment in Mumbai, India (upscale refined dining room atmosphere with elevated materials). Design direction: royal Deccan-inspired modern restaurant architecture with tall pointed arches, dark timber lattice screens, matte brass lanterns, and stone flooring. Lighting: diffused bright overcast afternoon daylight with calm neutral tones. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R021",
+    "name": "Dosa Cafe 21",
+    "city": "Delhi",
+    "cuisine": "Street Food",
+    "price_band": 1,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of quiet gallery-like dining interior with arched wall niches, matte ceramic vessels, minimalist oak furniture, and diffused daylight, for an upscale Street Food establishment in Delhi, India (approachable, clean, airy casual-dining atmosphere). Design direction: modern boutique casual dining hall with clean tiled open counter, timber communal table, matte black pendant lights, and calm daylight ambience. Lighting: refined neutral architectural lighting with soft warm highlights and realistic shadows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R022",
+    "name": "Tiffin Express 22",
+    "city": "Hyderabad",
+    "cuisine": "Seafood",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of intimate upscale dining room with fluted glass partitions, curved dark-walnut booths, and subtle warm architectural lighting, for an upscale Seafood establishment in Hyderabad, India (stylish contemporary boutique hospitality atmosphere). Design direction: modern coastal oyster and seafood house with honed marble counter, soft sea-glass tile backsplash, warm oak beams, and calm sunlit interior. Lighting: refined neutral architectural lighting with soft warm highlights and realistic shadows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R023",
+    "name": "Chaat Point 23",
+    "city": "Pune",
+    "cuisine": "Desserts",
+    "price_band": 1,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of serene indoor courtyard dining space with skylight, indoor courtyard tree, limewash plaster walls, and terrazzo floor, for an upscale Desserts establishment in Pune, India (approachable, clean, airy casual-dining atmosphere). Design direction: elegant modern dessert lounge with fluted cream walls, sculptural travertine tables, velvet sage armchairs, and soft diffused window light. Lighting: refined neutral architectural lighting with soft warm highlights and realistic shadows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R024",
+    "name": "Urban Darbar 24",
+    "city": "Chennai",
+    "cuisine": "Seafood",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of airy minimalist main dining room interior with natural linen curtains, pale oak tables, and woven cane chairs, for an upscale Seafood establishment in Chennai, India (stylish contemporary boutique hospitality atmosphere). Design direction: modern coastal oyster and seafood house with honed marble counter, soft sea-glass tile backsplash, warm oak beams, and calm sunlit interior. Lighting: golden-hour gentle natural light balanced with subtle understated interior sconces. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R025",
+    "name": "Dosa Co 25",
+    "city": "Bengaluru",
+    "cuisine": "North Indian",
+    "price_band": 3,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of modern heritage-inspired restaurant facade featuring warm terracotta brickwork, dark steel-framed windows, and lush entrance greenery, for an upscale North Indian establishment in Bengaluru, India (upscale refined dining room atmosphere with elevated materials). Design direction: timeless architectural Indian restaurant design with fluted limestone columns, warm walnut tables, terracotta planters, and balanced warm light. Lighting: golden-hour gentle natural light balanced with subtle understated interior sconces. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R026",
+    "name": "Urban Co 26",
+    "city": "Mumbai",
+    "cuisine": "South Indian",
+    "price_band": 1,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of sophisticated terrace dining pavilion with pergola shade, stone planters, lush ferns, and refined outdoor armchairs, for an upscale South Indian establishment in Mumbai, India (approachable, clean, airy casual-dining atmosphere). Design direction: contemporary Chennai minimalist dining aesthetic with cream limewash arches, carved wooden columns, copper water vessels, and soft sunlight. Lighting: diffused bright overcast afternoon daylight with calm neutral tones. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R027",
+    "name": "Sweet House 27",
+    "city": "Delhi",
+    "cuisine": "Chinese",
+    "price_band": 1,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of architectural double-height restaurant hall with exposed timber ceiling beams, pendant ceramic lamps, and generous spacing between tables, for an upscale Chinese establishment in Delhi, India (approachable, clean, airy casual-dining atmosphere). Design direction: minimalist Asian dining architecture with bamboo screen divider, bonsai centerpiece, charcoal plaster walls, and subtle warm architectural lighting. Lighting: diffused bright overcast afternoon daylight with calm neutral tones. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R028",
+    "name": "Urban Express 28",
+    "city": "Hyderabad",
+    "cuisine": "Biryani",
+    "price_band": 3,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of calm veranda-style restaurant dining area with louvered wooden shutters, natural rattan seating, and soft dappled daylight, for an upscale Biryani establishment in Hyderabad, India (upscale refined dining room atmosphere with elevated materials). Design direction: royal Deccan-inspired modern restaurant architecture with tall pointed arches, dark timber lattice screens, matte brass lanterns, and stone flooring. Lighting: golden-hour gentle natural light balanced with subtle understated interior sconces. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R029",
+    "name": "Tadka Junction 29",
+    "city": "Pune",
+    "cuisine": "South Indian",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of architectural double-height restaurant hall with exposed timber ceiling beams, pendant ceramic lamps, and generous spacing between tables, for an upscale South Indian establishment in Pune, India (stylish contemporary boutique hospitality atmosphere). Design direction: subtle South Indian heritage aesthetic with Athangudi-inspired muted tiles, dark teakwood accents, brass uruli centerpiece, and indoor palm fronds. Lighting: diffused bright overcast afternoon daylight with calm neutral tones. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R030",
+    "name": "Green Express 30",
+    "city": "Chennai",
+    "cuisine": "Healthy",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of serene indoor courtyard dining space with skylight, indoor courtyard tree, limewash plaster walls, and terrazzo floor, for an upscale Healthy establishment in Chennai, India (stylish contemporary boutique hospitality atmosphere). Design direction: Scandinavian-meets-Indian wellness bistro with minimalist travertine bar, linen pendant lights, sage ceramic planters, and sunlit concrete floor. Lighting: refined neutral architectural lighting with soft warm highlights and realistic shadows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R031",
+    "name": "Biryani Express 31",
+    "city": "Bengaluru",
+    "cuisine": "Desserts",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of refined corner cafe and bistro interior with banquette seating, travertine tabletops, and soft morning window light, for an upscale Desserts establishment in Bengaluru, India (stylish contemporary boutique hospitality atmosphere). Design direction: elegant modern dessert lounge with fluted cream walls, sculptural travertine tables, velvet sage armchairs, and soft diffused window light. Lighting: soft natural morning daylight streaming through tall windows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R032",
+    "name": "Dosa Point 32",
+    "city": "Mumbai",
+    "cuisine": "Seafood",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of serene indoor courtyard dining space with skylight, indoor courtyard tree, limewash plaster walls, and terrazzo floor, for an upscale Seafood establishment in Mumbai, India (stylish contemporary boutique hospitality atmosphere). Design direction: modern coastal oyster and seafood house with honed marble counter, soft sea-glass tile backsplash, warm oak beams, and calm sunlit interior. Lighting: refined neutral architectural lighting with soft warm highlights and realistic shadows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R033",
+    "name": "Tadka Express 33",
+    "city": "Delhi",
+    "cuisine": "North Indian",
+    "price_band": 1,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of quiet gallery-like dining interior with arched wall niches, matte ceramic vessels, minimalist oak furniture, and diffused daylight, for an upscale North Indian establishment in Delhi, India (approachable, clean, airy casual-dining atmosphere). Design direction: timeless architectural Indian restaurant design with fluted limestone columns, warm walnut tables, terracotta planters, and balanced warm light. Lighting: refined neutral architectural lighting with soft warm highlights and realistic shadows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R034",
+    "name": "Chaat Darbar 34",
+    "city": "Hyderabad",
+    "cuisine": "South Indian",
+    "price_band": 1,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of serene indoor courtyard dining space with skylight, indoor courtyard tree, limewash plaster walls, and terrazzo floor, for an upscale South Indian establishment in Hyderabad, India (approachable, clean, airy casual-dining atmosphere). Design direction: subtle South Indian heritage aesthetic with Athangudi-inspired muted tiles, dark teakwood accents, brass uruli centerpiece, and indoor palm fronds. Lighting: refined neutral architectural lighting with soft warm highlights and realistic shadows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R035",
+    "name": "Dosa Point 35",
+    "city": "Pune",
+    "cuisine": "Chinese",
+    "price_band": 3,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of calm veranda-style restaurant dining area with louvered wooden shutters, natural rattan seating, and soft dappled daylight, for an upscale Chinese establishment in Pune, India (upscale refined dining room atmosphere with elevated materials). Design direction: minimalist Asian dining architecture with bamboo screen divider, bonsai centerpiece, charcoal plaster walls, and subtle warm architectural lighting. Lighting: golden-hour gentle natural light balanced with subtle understated interior sconces. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R036",
+    "name": "Sweet Kitchen 36",
+    "city": "Chennai",
+    "cuisine": "Biryani",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of intimate upscale dining room with fluted glass partitions, curved dark-walnut booths, and subtle warm architectural lighting, for an upscale Biryani establishment in Chennai, India (stylish contemporary boutique hospitality atmosphere). Design direction: royal Deccan-inspired modern restaurant architecture with tall pointed arches, dark timber lattice screens, matte brass lanterns, and stone flooring. Lighting: refined neutral architectural lighting with soft warm highlights and realistic shadows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R037",
+    "name": "Urban Co 37",
+    "city": "Bengaluru",
+    "cuisine": "Street Food",
+    "price_band": 3,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of bright contemporary counter-service cafe interior with curved terrazzo service bar, floating wooden shelves, and clean plaster walls, for an upscale Street Food establishment in Bengaluru, India (upscale refined dining room atmosphere with elevated materials). Design direction: chic contemporary Indian bistro interior with warm terrazzo counter, mustard and cream accents, hanging greenery, and bright natural daylight. Lighting: soft natural morning daylight streaming through tall windows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R038",
+    "name": "Dosa Point 38",
+    "city": "Mumbai",
+    "cuisine": "Healthy",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of refined corner cafe and bistro interior with banquette seating, travertine tabletops, and soft morning window light, for an upscale Healthy establishment in Mumbai, India (stylish contemporary boutique hospitality atmosphere). Design direction: Scandinavian-meets-Indian wellness bistro with minimalist travertine bar, linen pendant lights, sage ceramic planters, and sunlit concrete floor. Lighting: soft natural morning daylight streaming through tall windows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R039",
+    "name": "Sweet Kitchen 39",
+    "city": "Delhi",
+    "cuisine": "Desserts",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of architectural double-height restaurant hall with exposed timber ceiling beams, pendant ceramic lamps, and generous spacing between tables, for an upscale Desserts establishment in Delhi, India (stylish contemporary boutique hospitality atmosphere). Design direction: elegant modern dessert lounge with fluted cream walls, sculptural travertine tables, velvet sage armchairs, and soft diffused window light. Lighting: diffused bright overcast afternoon daylight with calm neutral tones. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R040",
+    "name": "Sweet Express 40",
+    "city": "Hyderabad",
+    "cuisine": "Seafood",
+    "price_band": 1,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of refined corner cafe and bistro interior with banquette seating, travertine tabletops, and soft morning window light, for an upscale Seafood establishment in Hyderabad, India (approachable, clean, airy casual-dining atmosphere). Design direction: modern coastal oyster and seafood house with honed marble counter, soft sea-glass tile backsplash, warm oak beams, and calm sunlit interior. Lighting: soft natural morning daylight streaming through tall windows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R041",
+    "name": "Dosa House 41",
+    "city": "Pune",
+    "cuisine": "North Indian",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of sunlit street-level restaurant storefront facade with large arched glass windows, clean stone signage wall without text, and potted olive trees, for an upscale North Indian establishment in Pune, India (stylish contemporary boutique hospitality atmosphere). Design direction: timeless architectural Indian restaurant design with fluted limestone columns, warm walnut tables, terracotta planters, and balanced warm light. Lighting: soft natural morning daylight streaming through tall windows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R042",
+    "name": "Biryani Co 42",
+    "city": "Chennai",
+    "cuisine": "South Indian",
+    "price_band": 1,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of refined corner cafe and bistro interior with banquette seating, travertine tabletops, and soft morning window light, for an upscale South Indian establishment in Chennai, India (approachable, clean, airy casual-dining atmosphere). Design direction: subtle South Indian heritage aesthetic with Athangudi-inspired muted tiles, dark teakwood accents, brass uruli centerpiece, and indoor palm fronds. Lighting: soft natural morning daylight streaming through tall windows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R043",
+    "name": "Grill Co 43",
+    "city": "Bengaluru",
+    "cuisine": "North Indian",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of intimate upscale dining room with fluted glass partitions, curved dark-walnut booths, and subtle warm architectural lighting, for an upscale North Indian establishment in Bengaluru, India (stylish contemporary boutique hospitality atmosphere). Design direction: timeless architectural Indian restaurant design with fluted limestone columns, warm walnut tables, terracotta planters, and balanced warm light. Lighting: refined neutral architectural lighting with soft warm highlights and realistic shadows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R044",
+    "name": "Chaat Corner 44",
+    "city": "Mumbai",
+    "cuisine": "Biryani",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of bright contemporary counter-service cafe interior with curved terrazzo service bar, floating wooden shelves, and clean plaster walls, for an upscale Biryani establishment in Mumbai, India (stylish contemporary boutique hospitality atmosphere). Design direction: royal Deccan-inspired modern restaurant architecture with tall pointed arches, dark timber lattice screens, matte brass lanterns, and stone flooring. Lighting: soft natural morning daylight streaming through tall windows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R045",
+    "name": "Chaat Corner 45",
+    "city": "Delhi",
+    "cuisine": "Street Food",
+    "price_band": 3,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of sophisticated terrace dining pavilion with pergola shade, stone planters, lush ferns, and refined outdoor armchairs, for an upscale Street Food establishment in Delhi, India (upscale refined dining room atmosphere with elevated materials). Design direction: chic contemporary Indian bistro interior with warm terrazzo counter, mustard and cream accents, hanging greenery, and bright natural daylight. Lighting: diffused bright overcast afternoon daylight with calm neutral tones. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R046",
+    "name": "Royal Kitchen 46",
+    "city": "Hyderabad",
+    "cuisine": "Healthy",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of architectural double-height restaurant hall with exposed timber ceiling beams, pendant ceramic lamps, and generous spacing between tables, for an upscale Healthy establishment in Hyderabad, India (stylish contemporary boutique hospitality atmosphere). Design direction: Scandinavian-meets-Indian wellness bistro with minimalist travertine bar, linen pendant lights, sage ceramic planters, and sunlit concrete floor. Lighting: diffused bright overcast afternoon daylight with calm neutral tones. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R047",
+    "name": "Coastal Point 47",
+    "city": "Pune",
+    "cuisine": "Desserts",
+    "price_band": 1,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of calm veranda-style restaurant dining area with louvered wooden shutters, natural rattan seating, and soft dappled daylight, for an upscale Desserts establishment in Pune, India (approachable, clean, airy casual-dining atmosphere). Design direction: elegant modern dessert lounge with fluted cream walls, sculptural travertine tables, velvet sage armchairs, and soft diffused window light. Lighting: golden-hour gentle natural light balanced with subtle understated interior sconces. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R048",
+    "name": "Chaat House 48",
+    "city": "Chennai",
+    "cuisine": "Seafood",
+    "price_band": 1,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of architectural double-height restaurant hall with exposed timber ceiling beams, pendant ceramic lamps, and generous spacing between tables, for an upscale Seafood establishment in Chennai, India (approachable, clean, airy casual-dining atmosphere). Design direction: modern coastal oyster and seafood house with honed marble counter, soft sea-glass tile backsplash, warm oak beams, and calm sunlit interior. Lighting: diffused bright overcast afternoon daylight with calm neutral tones. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R049",
+    "name": "Chaat House 49",
+    "city": "Bengaluru",
+    "cuisine": "North Indian",
+    "price_band": 1,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of calm veranda-style restaurant dining area with louvered wooden shutters, natural rattan seating, and soft dappled daylight, for an upscale North Indian establishment in Bengaluru, India (approachable, clean, airy casual-dining atmosphere). Design direction: contemporary Delhi hospitality design with sandstone arches, brushed brass detailing, cream terrazzo floors, and tailored upholstered booths. Lighting: golden-hour gentle natural light balanced with subtle understated interior sconces. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R050",
+    "name": "Spice Point 50",
+    "city": "Mumbai",
+    "cuisine": "Street Food",
+    "price_band": 3,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of intimate upscale dining room with fluted glass partitions, curved dark-walnut booths, and subtle warm architectural lighting, for an upscale Street Food establishment in Mumbai, India (upscale refined dining room atmosphere with elevated materials). Design direction: chic contemporary Indian bistro interior with warm terrazzo counter, mustard and cream accents, hanging greenery, and bright natural daylight. Lighting: refined neutral architectural lighting with soft warm highlights and realistic shadows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R051",
+    "name": "Dosa Junction 51",
+    "city": "Delhi",
+    "cuisine": "Chinese",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of serene indoor courtyard dining space with skylight, indoor courtyard tree, limewash plaster walls, and terrazzo floor, for an upscale Chinese establishment in Delhi, India (stylish contemporary boutique hospitality atmosphere). Design direction: modern Shanghai-inspired bistro interior with jade-green ceramic tile accent wall, curved timber booths, pale stone tables, and diffused daylight. Lighting: refined neutral architectural lighting with soft warm highlights and realistic shadows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R052",
+    "name": "Urban Junction 52",
+    "city": "Hyderabad",
+    "cuisine": "Biryani",
+    "price_band": 1,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of sophisticated terrace dining pavilion with pergola shade, stone planters, lush ferns, and refined outdoor armchairs, for an upscale Biryani establishment in Hyderabad, India (approachable, clean, airy casual-dining atmosphere). Design direction: royal Deccan-inspired modern restaurant architecture with tall pointed arches, dark timber lattice screens, matte brass lanterns, and stone flooring. Lighting: diffused bright overcast afternoon daylight with calm neutral tones. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R053",
+    "name": "Dosa Cafe 53",
+    "city": "Pune",
+    "cuisine": "Street Food",
+    "price_band": 3,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of serene indoor courtyard dining space with skylight, indoor courtyard tree, limewash plaster walls, and terrazzo floor, for an upscale Street Food establishment in Pune, India (upscale refined dining room atmosphere with elevated materials). Design direction: modern boutique casual dining hall with clean tiled open counter, timber communal table, matte black pendant lights, and calm daylight ambience. Lighting: refined neutral architectural lighting with soft warm highlights and realistic shadows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R054",
+    "name": "Tiffin Corner 54",
+    "city": "Chennai",
+    "cuisine": "Healthy",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of calm veranda-style restaurant dining area with louvered wooden shutters, natural rattan seating, and soft dappled daylight, for an upscale Healthy establishment in Chennai, India (stylish contemporary boutique hospitality atmosphere). Design direction: Scandinavian-meets-Indian wellness bistro with minimalist travertine bar, linen pendant lights, sage ceramic planters, and sunlit concrete floor. Lighting: golden-hour gentle natural light balanced with subtle understated interior sconces. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R055",
+    "name": "Desi Cafe 55",
+    "city": "Bengaluru",
+    "cuisine": "Desserts",
+    "price_band": 1,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of intimate upscale dining room with fluted glass partitions, curved dark-walnut booths, and subtle warm architectural lighting, for an upscale Desserts establishment in Bengaluru, India (approachable, clean, airy casual-dining atmosphere). Design direction: elegant modern dessert lounge with fluted cream walls, sculptural travertine tables, velvet sage armchairs, and soft diffused window light. Lighting: refined neutral architectural lighting with soft warm highlights and realistic shadows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R056",
+    "name": "Tadka Cafe 56",
+    "city": "Mumbai",
+    "cuisine": "Seafood",
+    "price_band": 3,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of calm veranda-style restaurant dining area with louvered wooden shutters, natural rattan seating, and soft dappled daylight, for an upscale Seafood establishment in Mumbai, India (upscale refined dining room atmosphere with elevated materials). Design direction: modern coastal oyster and seafood house with honed marble counter, soft sea-glass tile backsplash, warm oak beams, and calm sunlit interior. Lighting: golden-hour gentle natural light balanced with subtle understated interior sconces. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R057",
+    "name": "Tadka Co 57",
+    "city": "Delhi",
+    "cuisine": "Healthy",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of airy minimalist main dining room interior with natural linen curtains, pale oak tables, and woven cane chairs, for an upscale Healthy establishment in Delhi, India (stylish contemporary boutique hospitality atmosphere). Design direction: airy sunlit conservatory cafe with glass roof, whitewashed brick, woven rattan chairs, fiddle-leaf fig trees, and serene natural light. Lighting: golden-hour gentle natural light balanced with subtle understated interior sconces. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R058",
+    "name": "Dosa Darbar 58",
+    "city": "Hyderabad",
+    "cuisine": "South Indian",
+    "price_band": 3,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of welcoming contemporary restaurant entrance with carved teakwood doorway, brass sconces, and quiet stone steps, for an upscale South Indian establishment in Hyderabad, India (upscale refined dining room atmosphere with elevated materials). Design direction: contemporary Chennai minimalist dining aesthetic with cream limewash arches, carved wooden columns, copper water vessels, and soft sunlight. Lighting: diffused bright overcast afternoon daylight with calm neutral tones. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R059",
+    "name": "Grill Cafe 59",
+    "city": "Pune",
+    "cuisine": "Chinese",
+    "price_band": 1,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of refined corner cafe and bistro interior with banquette seating, travertine tabletops, and soft morning window light, for an upscale Chinese establishment in Pune, India (approachable, clean, airy casual-dining atmosphere). Design direction: modern Shanghai-inspired bistro interior with jade-green ceramic tile accent wall, curved timber booths, pale stone tables, and diffused daylight. Lighting: soft natural morning daylight streaming through tall windows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R060",
+    "name": "Masala House 60",
+    "city": "Chennai",
+    "cuisine": "Biryani",
+    "price_band": 1,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of modern heritage-inspired restaurant facade featuring warm terracotta brickwork, dark steel-framed windows, and lush entrance greenery, for an upscale Biryani establishment in Chennai, India (approachable, clean, airy casual-dining atmosphere). Design direction: royal Deccan-inspired modern restaurant architecture with tall pointed arches, dark timber lattice screens, matte brass lanterns, and stone flooring. Lighting: golden-hour gentle natural light balanced with subtle understated interior sconces. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R061",
+    "name": "Royal Darbar 61",
+    "city": "Bengaluru",
+    "cuisine": "Street Food",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of refined corner cafe and bistro interior with banquette seating, travertine tabletops, and soft morning window light, for an upscale Street Food establishment in Bengaluru, India (stylish contemporary boutique hospitality atmosphere). Design direction: modern boutique casual dining hall with clean tiled open counter, timber communal table, matte black pendant lights, and calm daylight ambience. Lighting: soft natural morning daylight streaming through tall windows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R062",
+    "name": "Dragon Point 62",
+    "city": "Mumbai",
+    "cuisine": "Healthy",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of sunlit street-level restaurant storefront facade with large arched glass windows, clean stone signage wall without text, and potted olive trees, for an upscale Healthy establishment in Mumbai, India (stylish contemporary boutique hospitality atmosphere). Design direction: airy sunlit conservatory cafe with glass roof, whitewashed brick, woven rattan chairs, fiddle-leaf fig trees, and serene natural light. Lighting: soft natural morning daylight streaming through tall windows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R063",
+    "name": "Tiffin Darbar 63",
+    "city": "Delhi",
+    "cuisine": "Desserts",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of bright contemporary counter-service cafe interior with curved terrazzo service bar, floating wooden shelves, and clean plaster walls, for an upscale Desserts establishment in Delhi, India (stylish contemporary boutique hospitality atmosphere). Design direction: elegant modern dessert lounge with fluted cream walls, sculptural travertine tables, velvet sage armchairs, and soft diffused window light. Lighting: soft natural morning daylight streaming through tall windows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R064",
+    "name": "Spice House 64",
+    "city": "Hyderabad",
+    "cuisine": "South Indian",
+    "price_band": 3,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of sunlit street-level restaurant storefront facade with large arched glass windows, clean stone signage wall without text, and potted olive trees, for an upscale South Indian establishment in Hyderabad, India (upscale refined dining room atmosphere with elevated materials). Design direction: subtle South Indian heritage aesthetic with Athangudi-inspired muted tiles, dark teakwood accents, brass uruli centerpiece, and indoor palm fronds. Lighting: soft natural morning daylight streaming through tall windows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R065",
+    "name": "Desi Darbar 65",
+    "city": "Pune",
+    "cuisine": "North Indian",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of serene indoor courtyard dining space with skylight, indoor courtyard tree, limewash plaster walls, and terrazzo floor, for an upscale North Indian establishment in Pune, India (stylish contemporary boutique hospitality atmosphere). Design direction: timeless architectural Indian restaurant design with fluted limestone columns, warm walnut tables, terracotta planters, and balanced warm light. Lighting: refined neutral architectural lighting with soft warm highlights and realistic shadows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R066",
+    "name": "Dragon Hub 66",
+    "city": "Chennai",
+    "cuisine": "South Indian",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of intimate upscale dining room with fluted glass partitions, curved dark-walnut booths, and subtle warm architectural lighting, for an upscale South Indian establishment in Chennai, India (stylish contemporary boutique hospitality atmosphere). Design direction: subtle South Indian heritage aesthetic with Athangudi-inspired muted tiles, dark teakwood accents, brass uruli centerpiece, and indoor palm fronds. Lighting: refined neutral architectural lighting with soft warm highlights and realistic shadows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R067",
+    "name": "Dragon Hub 67",
+    "city": "Bengaluru",
+    "cuisine": "Chinese",
+    "price_band": 3,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of architectural double-height restaurant hall with exposed timber ceiling beams, pendant ceramic lamps, and generous spacing between tables, for an upscale Chinese establishment in Bengaluru, India (upscale refined dining room atmosphere with elevated materials). Design direction: modern Shanghai-inspired bistro interior with jade-green ceramic tile accent wall, curved timber booths, pale stone tables, and diffused daylight. Lighting: diffused bright overcast afternoon daylight with calm neutral tones. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R068",
+    "name": "Masala Cafe 68",
+    "city": "Mumbai",
+    "cuisine": "Biryani",
+    "price_band": 1,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of quiet gallery-like dining interior with arched wall niches, matte ceramic vessels, minimalist oak furniture, and diffused daylight, for an upscale Biryani establishment in Mumbai, India (approachable, clean, airy casual-dining atmosphere). Design direction: royal Deccan-inspired modern restaurant architecture with tall pointed arches, dark timber lattice screens, matte brass lanterns, and stone flooring. Lighting: refined neutral architectural lighting with soft warm highlights and realistic shadows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R069",
+    "name": "Dragon Kitchen 69",
+    "city": "Delhi",
+    "cuisine": "Street Food",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of architectural double-height restaurant hall with exposed timber ceiling beams, pendant ceramic lamps, and generous spacing between tables, for an upscale Street Food establishment in Delhi, India (stylish contemporary boutique hospitality atmosphere). Design direction: modern boutique casual dining hall with clean tiled open counter, timber communal table, matte black pendant lights, and calm daylight ambience. Lighting: diffused bright overcast afternoon daylight with calm neutral tones. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R070",
+    "name": "Biryani Hub 70",
+    "city": "Hyderabad",
+    "cuisine": "Healthy",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of welcoming contemporary restaurant entrance with carved teakwood doorway, brass sconces, and quiet stone steps, for an upscale Healthy establishment in Hyderabad, India (stylish contemporary boutique hospitality atmosphere). Design direction: airy sunlit conservatory cafe with glass roof, whitewashed brick, woven rattan chairs, fiddle-leaf fig trees, and serene natural light. Lighting: diffused bright overcast afternoon daylight with calm neutral tones. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R071",
+    "name": "Tiffin Cafe 71",
+    "city": "Pune",
+    "cuisine": "South Indian",
+    "price_band": 3,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of architectural double-height restaurant hall with exposed timber ceiling beams, pendant ceramic lamps, and generous spacing between tables, for an upscale South Indian establishment in Pune, India (upscale refined dining room atmosphere with elevated materials). Design direction: subtle South Indian heritage aesthetic with Athangudi-inspired muted tiles, dark teakwood accents, brass uruli centerpiece, and indoor palm fronds. Lighting: diffused bright overcast afternoon daylight with calm neutral tones. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R072",
+    "name": "Biryani Cafe 72",
+    "city": "Chennai",
+    "cuisine": "Seafood",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of serene indoor courtyard dining space with skylight, indoor courtyard tree, limewash plaster walls, and terrazzo floor, for an upscale Seafood establishment in Chennai, India (stylish contemporary boutique hospitality atmosphere). Design direction: refined waterfront coastal dining pavilion with whitewashed arches, rope-woven armchairs, limestone flooring, and crisp natural daylight. Lighting: refined neutral architectural lighting with soft warm highlights and realistic shadows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R073",
+    "name": "Tadka Cafe 73",
+    "city": "Bengaluru",
+    "cuisine": "North Indian",
+    "price_band": 3,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of refined corner cafe and bistro interior with banquette seating, travertine tabletops, and soft morning window light, for an upscale North Indian establishment in Bengaluru, India (upscale refined dining room atmosphere with elevated materials). Design direction: timeless architectural Indian restaurant design with fluted limestone columns, warm walnut tables, terracotta planters, and balanced warm light. Lighting: soft natural morning daylight streaming through tall windows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R074",
+    "name": "Desi Kitchen 74",
+    "city": "Mumbai",
+    "cuisine": "South Indian",
+    "price_band": 3,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of welcoming contemporary restaurant entrance with carved teakwood doorway, brass sconces, and quiet stone steps, for an upscale South Indian establishment in Mumbai, India (upscale refined dining room atmosphere with elevated materials). Design direction: modern coastal Karnataka architectural style with laterite-toned plaster, woven cane backs, granite tabletops, and lush courtyard greenery. Lighting: diffused bright overcast afternoon daylight with calm neutral tones. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R075",
+    "name": "Coastal Corner 75",
+    "city": "Delhi",
+    "cuisine": "Chinese",
+    "price_band": 3,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of calm veranda-style restaurant dining area with louvered wooden shutters, natural rattan seating, and soft dappled daylight, for an upscale Chinese establishment in Delhi, India (upscale refined dining room atmosphere with elevated materials). Design direction: modern Shanghai-inspired bistro interior with jade-green ceramic tile accent wall, curved timber booths, pale stone tables, and diffused daylight. Lighting: golden-hour gentle natural light balanced with subtle understated interior sconces. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R076",
+    "name": "Tiffin Express 76",
+    "city": "Hyderabad",
+    "cuisine": "Biryani",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of sunlit street-level restaurant storefront facade with large arched glass windows, clean stone signage wall without text, and potted olive trees, for an upscale Biryani establishment in Hyderabad, India (stylish contemporary boutique hospitality atmosphere). Design direction: royal Deccan-inspired modern restaurant architecture with tall pointed arches, dark timber lattice screens, matte brass lanterns, and stone flooring. Lighting: soft natural morning daylight streaming through tall windows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R077",
+    "name": "Green Cafe 77",
+    "city": "Pune",
+    "cuisine": "Street Food",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of calm veranda-style restaurant dining area with louvered wooden shutters, natural rattan seating, and soft dappled daylight, for an upscale Street Food establishment in Pune, India (stylish contemporary boutique hospitality atmosphere). Design direction: modern boutique casual dining hall with clean tiled open counter, timber communal table, matte black pendant lights, and calm daylight ambience. Lighting: golden-hour gentle natural light balanced with subtle understated interior sconces. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R078",
+    "name": "Tadka Junction 78",
+    "city": "Chennai",
+    "cuisine": "North Indian",
+    "price_band": 1,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of airy minimalist main dining room interior with natural linen curtains, pale oak tables, and woven cane chairs, for an upscale North Indian establishment in Chennai, India (approachable, clean, airy casual-dining atmosphere). Design direction: timeless architectural Indian restaurant design with fluted limestone columns, warm walnut tables, terracotta planters, and balanced warm light. Lighting: golden-hour gentle natural light balanced with subtle understated interior sconces. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R079",
+    "name": "Spice Kitchen 79",
+    "city": "Bengaluru",
+    "cuisine": "Desserts",
+    "price_band": 3,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of architectural double-height restaurant hall with exposed timber ceiling beams, pendant ceramic lamps, and generous spacing between tables, for an upscale Desserts establishment in Bengaluru, India (upscale refined dining room atmosphere with elevated materials). Design direction: minimalist boutique bakery cafe interior with arched display alcove, blush-sand plaster, oak cafe tables, ceramic vases, and airy daylight. Lighting: diffused bright overcast afternoon daylight with calm neutral tones. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R080",
+    "name": "Sweet Point 80",
+    "city": "Mumbai",
+    "cuisine": "Seafood",
+    "price_band": 3,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of refined corner cafe and bistro interior with banquette seating, travertine tabletops, and soft morning window light, for an upscale Seafood establishment in Mumbai, India (upscale refined dining room atmosphere with elevated materials). Design direction: refined waterfront coastal dining pavilion with whitewashed arches, rope-woven armchairs, limestone flooring, and crisp natural daylight. Lighting: soft natural morning daylight streaming through tall windows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R081",
+    "name": "Sweet Kitchen 81",
+    "city": "Delhi",
+    "cuisine": "North Indian",
+    "price_band": 3,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of modern heritage-inspired restaurant facade featuring warm terracotta brickwork, dark steel-framed windows, and lush entrance greenery, for an upscale North Indian establishment in Delhi, India (upscale refined dining room atmosphere with elevated materials). Design direction: contemporary Delhi hospitality design with sandstone arches, brushed brass detailing, cream terrazzo floors, and tailored upholstered booths. Lighting: golden-hour gentle natural light balanced with subtle understated interior sconces. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R082",
+    "name": "Green Hub 82",
+    "city": "Hyderabad",
+    "cuisine": "South Indian",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of airy minimalist main dining room interior with natural linen curtains, pale oak tables, and woven cane chairs, for an upscale South Indian establishment in Hyderabad, India (stylish contemporary boutique hospitality atmosphere). Design direction: modern coastal Karnataka architectural style with laterite-toned plaster, woven cane backs, granite tabletops, and lush courtyard greenery. Lighting: golden-hour gentle natural light balanced with subtle understated interior sconces. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R083",
+    "name": "Dragon Point 83",
+    "city": "Pune",
+    "cuisine": "Chinese",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of intimate upscale dining room with fluted glass partitions, curved dark-walnut booths, and subtle warm architectural lighting, for an upscale Chinese establishment in Pune, India (stylish contemporary boutique hospitality atmosphere). Design direction: modern Shanghai-inspired bistro interior with jade-green ceramic tile accent wall, curved timber booths, pale stone tables, and diffused daylight. Lighting: refined neutral architectural lighting with soft warm highlights and realistic shadows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R084",
+    "name": "Tadka Point 84",
+    "city": "Chennai",
+    "cuisine": "Biryani",
+    "price_band": 1,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of welcoming contemporary restaurant entrance with carved teakwood doorway, brass sconces, and quiet stone steps, for an upscale Biryani establishment in Chennai, India (approachable, clean, airy casual-dining atmosphere). Design direction: royal Deccan-inspired modern restaurant architecture with tall pointed arches, dark timber lattice screens, matte brass lanterns, and stone flooring. Lighting: diffused bright overcast afternoon daylight with calm neutral tones. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R085",
+    "name": "Sweet Corner 85",
+    "city": "Bengaluru",
+    "cuisine": "South Indian",
+    "price_band": 3,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of modern heritage-inspired restaurant facade featuring warm terracotta brickwork, dark steel-framed windows, and lush entrance greenery, for an upscale South Indian establishment in Bengaluru, India (upscale refined dining room atmosphere with elevated materials). Design direction: contemporary Chennai minimalist dining aesthetic with cream limewash arches, carved wooden columns, copper water vessels, and soft sunlight. Lighting: golden-hour gentle natural light balanced with subtle understated interior sconces. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R086",
+    "name": "Tadka Co 86",
+    "city": "Mumbai",
+    "cuisine": "Healthy",
+    "price_band": 3,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of modern heritage-inspired restaurant facade featuring warm terracotta brickwork, dark steel-framed windows, and lush entrance greenery, for an upscale Healthy establishment in Mumbai, India (upscale refined dining room atmosphere with elevated materials). Design direction: Scandinavian-meets-Indian wellness bistro with minimalist travertine bar, linen pendant lights, sage ceramic planters, and sunlit concrete floor. Lighting: golden-hour gentle natural light balanced with subtle understated interior sconces. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R087",
+    "name": "Dosa Co 87",
+    "city": "Delhi",
+    "cuisine": "Desserts",
+    "price_band": 1,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of calm veranda-style restaurant dining area with louvered wooden shutters, natural rattan seating, and soft dappled daylight, for an upscale Desserts establishment in Delhi, India (approachable, clean, airy casual-dining atmosphere). Design direction: minimalist boutique bakery cafe interior with arched display alcove, blush-sand plaster, oak cafe tables, ceramic vases, and airy daylight. Lighting: golden-hour gentle natural light balanced with subtle understated interior sconces. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R088",
+    "name": "Masala Express 88",
+    "city": "Hyderabad",
+    "cuisine": "Seafood",
+    "price_band": 1,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of architectural double-height restaurant hall with exposed timber ceiling beams, pendant ceramic lamps, and generous spacing between tables, for an upscale Seafood establishment in Hyderabad, India (approachable, clean, airy casual-dining atmosphere). Design direction: refined waterfront coastal dining pavilion with whitewashed arches, rope-woven armchairs, limestone flooring, and crisp natural daylight. Lighting: diffused bright overcast afternoon daylight with calm neutral tones. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R089",
+    "name": "Spice Express 89",
+    "city": "Pune",
+    "cuisine": "North Indian",
+    "price_band": 3,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of quiet gallery-like dining interior with arched wall niches, matte ceramic vessels, minimalist oak furniture, and diffused daylight, for an upscale North Indian establishment in Pune, India (upscale refined dining room atmosphere with elevated materials). Design direction: contemporary Delhi hospitality design with sandstone arches, brushed brass detailing, cream terrazzo floors, and tailored upholstered booths. Lighting: refined neutral architectural lighting with soft warm highlights and realistic shadows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R090",
+    "name": "Tiffin Junction 90",
+    "city": "Chennai",
+    "cuisine": "South Indian",
+    "price_band": 3,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of bright contemporary counter-service cafe interior with curved terrazzo service bar, floating wooden shelves, and clean plaster walls, for an upscale South Indian establishment in Chennai, India (upscale refined dining room atmosphere with elevated materials). Design direction: contemporary Chennai minimalist dining aesthetic with cream limewash arches, carved wooden columns, copper water vessels, and soft sunlight. Lighting: soft natural morning daylight streaming through tall windows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R091",
+    "name": "Sweet Junction 91",
+    "city": "Bengaluru",
+    "cuisine": "Chinese",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of bright contemporary counter-service cafe interior with curved terrazzo service bar, floating wooden shelves, and clean plaster walls, for an upscale Chinese establishment in Bengaluru, India (stylish contemporary boutique hospitality atmosphere). Design direction: modern Shanghai-inspired bistro interior with jade-green ceramic tile accent wall, curved timber booths, pale stone tables, and diffused daylight. Lighting: soft natural morning daylight streaming through tall windows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R092",
+    "name": "Chaat Darbar 92",
+    "city": "Mumbai",
+    "cuisine": "Chinese",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of airy minimalist main dining room interior with natural linen curtains, pale oak tables, and woven cane chairs, for an upscale Chinese establishment in Mumbai, India (stylish contemporary boutique hospitality atmosphere). Design direction: serene contemporary East Asian restaurant interior with vertical cedar slats, soft rice-paper pendant lanterns, dark slate floor, and minimalist oak seating. Lighting: golden-hour gentle natural light balanced with subtle understated interior sconces. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R093",
+    "name": "Biryani Express 93",
+    "city": "Delhi",
+    "cuisine": "Street Food",
+    "price_band": 1,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of serene indoor courtyard dining space with skylight, indoor courtyard tree, limewash plaster walls, and terrazzo floor, for an upscale Street Food establishment in Delhi, India (approachable, clean, airy casual-dining atmosphere). Design direction: chic contemporary Indian bistro interior with warm terrazzo counter, mustard and cream accents, hanging greenery, and bright natural daylight. Lighting: refined neutral architectural lighting with soft warm highlights and realistic shadows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R094",
+    "name": "Spice House 94",
+    "city": "Hyderabad",
+    "cuisine": "Healthy",
+    "price_band": 3,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of quiet gallery-like dining interior with arched wall niches, matte ceramic vessels, minimalist oak furniture, and diffused daylight, for an upscale Healthy establishment in Hyderabad, India (upscale refined dining room atmosphere with elevated materials). Design direction: Scandinavian-meets-Indian wellness bistro with minimalist travertine bar, linen pendant lights, sage ceramic planters, and sunlit concrete floor. Lighting: refined neutral architectural lighting with soft warm highlights and realistic shadows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R095",
+    "name": "Urban Express 95",
+    "city": "Pune",
+    "cuisine": "Desserts",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of intimate upscale dining room with fluted glass partitions, curved dark-walnut booths, and subtle warm architectural lighting, for an upscale Desserts establishment in Pune, India (stylish contemporary boutique hospitality atmosphere). Design direction: minimalist boutique bakery cafe interior with arched display alcove, blush-sand plaster, oak cafe tables, ceramic vases, and airy daylight. Lighting: refined neutral architectural lighting with soft warm highlights and realistic shadows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R096",
+    "name": "Biryani Hub 96",
+    "city": "Chennai",
+    "cuisine": "Seafood",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of calm veranda-style restaurant dining area with louvered wooden shutters, natural rattan seating, and soft dappled daylight, for an upscale Seafood establishment in Chennai, India (stylish contemporary boutique hospitality atmosphere). Design direction: refined waterfront coastal dining pavilion with whitewashed arches, rope-woven armchairs, limestone flooring, and crisp natural daylight. Lighting: golden-hour gentle natural light balanced with subtle understated interior sconces. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R097",
+    "name": "Dosa Junction 97",
+    "city": "Bengaluru",
+    "cuisine": "North Indian",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of sunlit street-level restaurant storefront facade with large arched glass windows, clean stone signage wall without text, and potted olive trees, for an upscale North Indian establishment in Bengaluru, India (stylish contemporary boutique hospitality atmosphere). Design direction: contemporary Delhi hospitality design with sandstone arches, brushed brass detailing, cream terrazzo floors, and tailored upholstered booths. Lighting: soft natural morning daylight streaming through tall windows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R098",
+    "name": "Dosa Junction 98",
+    "city": "Mumbai",
+    "cuisine": "South Indian",
+    "price_band": 1,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of sophisticated terrace dining pavilion with pergola shade, stone planters, lush ferns, and refined outdoor armchairs, for an upscale South Indian establishment in Mumbai, India (approachable, clean, airy casual-dining atmosphere). Design direction: contemporary Chennai minimalist dining aesthetic with cream limewash arches, carved wooden columns, copper water vessels, and soft sunlight. Lighting: diffused bright overcast afternoon daylight with calm neutral tones. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R099",
+    "name": "Coastal Co 99",
+    "city": "Delhi",
+    "cuisine": "Seafood",
+    "price_band": 3,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of airy minimalist main dining room interior with natural linen curtains, pale oak tables, and woven cane chairs, for an upscale Seafood establishment in Delhi, India (upscale refined dining room atmosphere with elevated materials). Design direction: modern coastal oyster and seafood house with honed marble counter, soft sea-glass tile backsplash, warm oak beams, and calm sunlit interior. Lighting: golden-hour gentle natural light balanced with subtle understated interior sconces. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R100",
+    "name": "Masala Point 100",
+    "city": "Hyderabad",
+    "cuisine": "Biryani",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of modern heritage-inspired restaurant facade featuring warm terracotta brickwork, dark steel-framed windows, and lush entrance greenery, for an upscale Biryani establishment in Hyderabad, India (stylish contemporary boutique hospitality atmosphere). Design direction: elegant heritage-modern Indian dining pavilion with patterned stone inlay floor, arched courtyard view, soft linen drapes, and natural light. Lighting: golden-hour gentle natural light balanced with subtle understated interior sconces. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R101",
+    "name": "Dosa Darbar 101",
+    "city": "Pune",
+    "cuisine": "Street Food",
+    "price_band": 1,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of refined corner cafe and bistro interior with banquette seating, travertine tabletops, and soft morning window light, for an upscale Street Food establishment in Pune, India (approachable, clean, airy casual-dining atmosphere). Design direction: chic contemporary Indian bistro interior with warm terrazzo counter, mustard and cream accents, hanging greenery, and bright natural daylight. Lighting: soft natural morning daylight streaming through tall windows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R102",
+    "name": "Coastal Express 102",
+    "city": "Chennai",
+    "cuisine": "Healthy",
+    "price_band": 1,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of sunlit street-level restaurant storefront facade with large arched glass windows, clean stone signage wall without text, and potted olive trees, for an upscale Healthy establishment in Chennai, India (approachable, clean, airy casual-dining atmosphere). Design direction: Scandinavian-meets-Indian wellness bistro with minimalist travertine bar, linen pendant lights, sage ceramic planters, and sunlit concrete floor. Lighting: soft natural morning daylight streaming through tall windows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R103",
+    "name": "Green Cafe 103",
+    "city": "Bengaluru",
+    "cuisine": "Desserts",
+    "price_band": 3,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of bright contemporary counter-service cafe interior with curved terrazzo service bar, floating wooden shelves, and clean plaster walls, for an upscale Desserts establishment in Bengaluru, India (upscale refined dining room atmosphere with elevated materials). Design direction: minimalist boutique bakery cafe interior with arched display alcove, blush-sand plaster, oak cafe tables, ceramic vases, and airy daylight. Lighting: soft natural morning daylight streaming through tall windows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R104",
+    "name": "Chaat Express 104",
+    "city": "Mumbai",
+    "cuisine": "Seafood",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of sunlit street-level restaurant storefront facade with large arched glass windows, clean stone signage wall without text, and potted olive trees, for an upscale Seafood establishment in Mumbai, India (stylish contemporary boutique hospitality atmosphere). Design direction: modern coastal oyster and seafood house with honed marble counter, soft sea-glass tile backsplash, warm oak beams, and calm sunlit interior. Lighting: soft natural morning daylight streaming through tall windows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R105",
+    "name": "Spice Junction 105",
+    "city": "Delhi",
+    "cuisine": "North Indian",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of welcoming contemporary restaurant entrance with carved teakwood doorway, brass sconces, and quiet stone steps, for an upscale North Indian establishment in Delhi, India (stylish contemporary boutique hospitality atmosphere). Design direction: contemporary Delhi hospitality design with sandstone arches, brushed brass detailing, cream terrazzo floors, and tailored upholstered booths. Lighting: diffused bright overcast afternoon daylight with calm neutral tones. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R106",
+    "name": "Tadka House 106",
+    "city": "Hyderabad",
+    "cuisine": "Healthy",
+    "price_band": 3,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of sophisticated terrace dining pavilion with pergola shade, stone planters, lush ferns, and refined outdoor armchairs, for an upscale Healthy establishment in Hyderabad, India (upscale refined dining room atmosphere with elevated materials). Design direction: bright botanical organic cafe interior with abundant indoor greenery, pale ash wood tables, cream limewash walls, and floor-to-ceiling daylight windows. Lighting: diffused bright overcast afternoon daylight with calm neutral tones. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R107",
+    "name": "Masala Express 107",
+    "city": "Pune",
+    "cuisine": "Chinese",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of modern heritage-inspired restaurant facade featuring warm terracotta brickwork, dark steel-framed windows, and lush entrance greenery, for an upscale Chinese establishment in Pune, India (stylish contemporary boutique hospitality atmosphere). Design direction: modern Shanghai-inspired bistro interior with jade-green ceramic tile accent wall, curved timber booths, pale stone tables, and diffused daylight. Lighting: golden-hour gentle natural light balanced with subtle understated interior sconces. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R108",
+    "name": "Grill Darbar 108",
+    "city": "Chennai",
+    "cuisine": "Biryani",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of quiet gallery-like dining interior with arched wall niches, matte ceramic vessels, minimalist oak furniture, and diffused daylight, for an upscale Biryani establishment in Chennai, India (stylish contemporary boutique hospitality atmosphere). Design direction: elegant heritage-modern Indian dining pavilion with patterned stone inlay floor, arched courtyard view, soft linen drapes, and natural light. Lighting: refined neutral architectural lighting with soft warm highlights and realistic shadows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R109",
+    "name": "Urban Junction 109",
+    "city": "Bengaluru",
+    "cuisine": "Street Food",
+    "price_band": 1,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of architectural double-height restaurant hall with exposed timber ceiling beams, pendant ceramic lamps, and generous spacing between tables, for an upscale Street Food establishment in Bengaluru, India (approachable, clean, airy casual-dining atmosphere). Design direction: chic contemporary Indian bistro interior with warm terrazzo counter, mustard and cream accents, hanging greenery, and bright natural daylight. Lighting: diffused bright overcast afternoon daylight with calm neutral tones. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R110",
+    "name": "Urban Darbar 110",
+    "city": "Mumbai",
+    "cuisine": "Healthy",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of calm veranda-style restaurant dining area with louvered wooden shutters, natural rattan seating, and soft dappled daylight, for an upscale Healthy establishment in Mumbai, India (stylish contemporary boutique hospitality atmosphere). Design direction: airy sunlit conservatory cafe with glass roof, whitewashed brick, woven rattan chairs, fiddle-leaf fig trees, and serene natural light. Lighting: golden-hour gentle natural light balanced with subtle understated interior sconces. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R111",
+    "name": "Sweet Co 111",
+    "city": "Delhi",
+    "cuisine": "Desserts",
+    "price_band": 1,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of sophisticated terrace dining pavilion with pergola shade, stone planters, lush ferns, and refined outdoor armchairs, for an upscale Desserts establishment in Delhi, India (approachable, clean, airy casual-dining atmosphere). Design direction: minimalist boutique bakery cafe interior with arched display alcove, blush-sand plaster, oak cafe tables, ceramic vases, and airy daylight. Lighting: diffused bright overcast afternoon daylight with calm neutral tones. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R112",
+    "name": "Coastal Corner 112",
+    "city": "Hyderabad",
+    "cuisine": "Seafood",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of welcoming contemporary restaurant entrance with carved teakwood doorway, brass sconces, and quiet stone steps, for an upscale Seafood establishment in Hyderabad, India (stylish contemporary boutique hospitality atmosphere). Design direction: modern coastal oyster and seafood house with honed marble counter, soft sea-glass tile backsplash, warm oak beams, and calm sunlit interior. Lighting: diffused bright overcast afternoon daylight with calm neutral tones. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R113",
+    "name": "Coastal Kitchen 113",
+    "city": "Pune",
+    "cuisine": "North Indian",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of airy minimalist main dining room interior with natural linen curtains, pale oak tables, and woven cane chairs, for an upscale North Indian establishment in Pune, India (stylish contemporary boutique hospitality atmosphere). Design direction: contemporary Delhi hospitality design with sandstone arches, brushed brass detailing, cream terrazzo floors, and tailored upholstered booths. Lighting: golden-hour gentle natural light balanced with subtle understated interior sconces. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R114",
+    "name": "Coastal Point 114",
+    "city": "Chennai",
+    "cuisine": "South Indian",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of calm veranda-style restaurant dining area with louvered wooden shutters, natural rattan seating, and soft dappled daylight, for an upscale South Indian establishment in Chennai, India (stylish contemporary boutique hospitality atmosphere). Design direction: modern coastal Karnataka architectural style with laterite-toned plaster, woven cane backs, granite tabletops, and lush courtyard greenery. Lighting: golden-hour gentle natural light balanced with subtle understated interior sconces. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R115",
+    "name": "Urban Point 115",
+    "city": "Bengaluru",
+    "cuisine": "Chinese",
+    "price_band": 3,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of quiet gallery-like dining interior with arched wall niches, matte ceramic vessels, minimalist oak furniture, and diffused daylight, for an upscale Chinese establishment in Bengaluru, India (upscale refined dining room atmosphere with elevated materials). Design direction: modern Shanghai-inspired bistro interior with jade-green ceramic tile accent wall, curved timber booths, pale stone tables, and diffused daylight. Lighting: refined neutral architectural lighting with soft warm highlights and realistic shadows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R116",
+    "name": "Tiffin Co 116",
+    "city": "Mumbai",
+    "cuisine": "Biryani",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of sunlit street-level restaurant storefront facade with large arched glass windows, clean stone signage wall without text, and potted olive trees, for an upscale Biryani establishment in Mumbai, India (stylish contemporary boutique hospitality atmosphere). Design direction: elegant heritage-modern Indian dining pavilion with patterned stone inlay floor, arched courtyard view, soft linen drapes, and natural light. Lighting: soft natural morning daylight streaming through tall windows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R117",
+    "name": "Dragon Corner 117",
+    "city": "Delhi",
+    "cuisine": "Street Food",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of calm veranda-style restaurant dining area with louvered wooden shutters, natural rattan seating, and soft dappled daylight, for an upscale Street Food establishment in Delhi, India (stylish contemporary boutique hospitality atmosphere). Design direction: chic contemporary Indian bistro interior with warm terrazzo counter, mustard and cream accents, hanging greenery, and bright natural daylight. Lighting: golden-hour gentle natural light balanced with subtle understated interior sconces. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R118",
+    "name": "Biryani Corner 118",
+    "city": "Hyderabad",
+    "cuisine": "Healthy",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of intimate upscale dining room with fluted glass partitions, curved dark-walnut booths, and subtle warm architectural lighting, for an upscale Healthy establishment in Hyderabad, India (stylish contemporary boutique hospitality atmosphere). Design direction: airy sunlit conservatory cafe with glass roof, whitewashed brick, woven rattan chairs, fiddle-leaf fig trees, and serene natural light. Lighting: refined neutral architectural lighting with soft warm highlights and realistic shadows. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R119",
+    "name": "Urban Kitchen 119",
+    "city": "Pune",
+    "cuisine": "Desserts",
+    "price_band": 2,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of modern heritage-inspired restaurant facade featuring warm terracotta brickwork, dark steel-framed windows, and lush entrance greenery, for an upscale Desserts establishment in Pune, India (stylish contemporary boutique hospitality atmosphere). Design direction: minimalist boutique bakery cafe interior with arched display alcove, blush-sand plaster, oak cafe tables, ceramic vases, and airy daylight. Lighting: golden-hour gentle natural light balanced with subtle understated interior sconces. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  },
+  {
+    "id": "R120",
+    "name": "Urban Point 120",
+    "city": "Chennai",
+    "cuisine": "Chinese",
+    "price_band": 1,
+    "prompt": "Editorial architectural hospitality photograph (16:9 wide landscape) of sophisticated terrace dining pavilion with pergola shade, stone planters, lush ferns, and refined outdoor armchairs, for an upscale Chinese establishment in Chennai, India (approachable, clean, airy casual-dining atmosphere). Design direction: modern Shanghai-inspired bistro interior with jade-green ceramic tile accent wall, curved timber booths, pale stone tables, and diffused daylight. Lighting: diffused bright overcast afternoon daylight with calm neutral tones. Color harmony: crisp natural neutrals, warm cream plaster, natural wood, subtle deep forest-green accents. Shot on medium-format architectural camera, sharp focus, realistic textures, balanced exposure, no oversaturation, no heavy orange cast. Strictly NO people, NO crowds, NO food close-ups, NO vegetable stalls, NO street vendors, NO vehicles, NO text, NO logos, NO signage, NO watermarks."
+  }
+]
