@@ -7,6 +7,7 @@ databases:
 services:
   - type: web
     name: twiggy-genie-api
+    plan: free
     runtime: docker
     dockerfilePath: ./backend/Dockerfile
     dockerContext: .
