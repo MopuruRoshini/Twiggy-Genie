@@ -20,6 +20,7 @@ import { useCart } from '../context/CartContext';
 import { SUGGESTED_PROMPTS, useGenieChat } from '../context/GenieChatContext';
 import { TwiggyGenieIcon } from './BrandLogo';
 import { DishImage } from './DishImage';
+import { resolveDishImage } from '../utils/dishImages';
 import { ChatMarkdown } from './ChatMarkdown';
 
 /**
@@ -462,7 +463,7 @@ export const GenieChatWidget: React.FC = () => {
                                 className="flex items-center gap-2.5 rounded-xl bg-white dark:bg-[#16201B] border border-forest/10 hover:border-forest/30 p-2 transition-colors"
                               >
                                 <DishImage
-                                  src={dish.image_url}
+                                  src={resolveDishImage(dish.id, dish.image_url)}
                                   alt={dish.name}
                                   vegType={dish.veg_type}
                                   compact

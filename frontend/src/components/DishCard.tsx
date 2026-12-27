@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { Clock, Flame, Plus, ShieldAlert, Star } from 'lucide-react';
 import { Dish } from '../types';
 import { DishImage } from './DishImage';
+import { resolveDishImage } from '../utils/dishImages';
 
 interface DishCardProps {
   dish: Dish;
@@ -28,7 +29,7 @@ export const DishCard: React.FC<DishCardProps> = ({ dish, onAdd, disabled = fals
     <div className="bg-white dark:bg-[#16201B] rounded-2xl border border-black/5 dark:border-white/10 shadow-card hover:shadow-soft transition-all overflow-hidden flex flex-col">
       <Link to={`/dishes/${dish.id}`} className="relative aspect-[4/3] bg-cream-dark overflow-hidden block">
         <DishImage
-          src={dish.image_url}
+          src={resolveDishImage(dish.id, dish.image_url)}
           alt={dish.name}
           vegType={dish.veg_type}
           loading="lazy"

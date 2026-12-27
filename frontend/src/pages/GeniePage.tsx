@@ -24,6 +24,7 @@ import { useCart } from '../context/CartContext';
 import { SUGGESTED_PROMPTS, useGenieChat } from '../context/GenieChatContext';
 import { BrandLogo, TwiggyGenieIcon } from '../components/BrandLogo';
 import { DishImage } from '../components/DishImage';
+import { resolveDishImage } from '../utils/dishImages';
 import { ChatMarkdown } from '../components/ChatMarkdown';
 
 export const GeniePage: React.FC = () => {
@@ -311,7 +312,7 @@ export const GeniePage: React.FC = () => {
                           className="flex items-center gap-3 rounded-2xl bg-white dark:bg-[#16201B] border border-forest/10 hover:border-forest/30 p-2.5 shadow-sm transition-colors"
                         >
                           <DishImage
-                            src={dish.image_url}
+                            src={resolveDishImage(dish.id, dish.image_url)}
                             alt={dish.name}
                             vegType={dish.veg_type}
                             compact
@@ -516,7 +517,7 @@ const CartDrawerContent: React.FC<{
           {cart.items.map((item: any) => (
             <div key={item.dish_id} className="flex gap-2.5 p-2.5 rounded-2xl bg-cream/70 dark:bg-[#0F1713] border border-forest/10">
               <DishImage
-                src={item.image_url}
+                src={resolveDishImage(item.dish_id, item.image_url)}
                 alt={item.dish_name}
                 compact
                 className="w-12 h-12 rounded-xl shrink-0"

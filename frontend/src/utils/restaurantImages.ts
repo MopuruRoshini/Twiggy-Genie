@@ -16,6 +16,18 @@ const VERIFIED_CUISINE_IMAGES: Record<string, string> = {
 };
 
 /**
+ * Resolves a restaurant's own unique architectural/interior photograph by official ID (R001..R120).
+ * Always prefers /images/restaurants/<ID>.jpg over backend cuisine food fallbacks so every
+ * restaurant card shows its distinct place photo on deployed static hosts (e.g. Vercel).
+ */
+export function resolveRestaurantImage(restaurantId?: string | null, apiImageUrl?: string | null): string | null {
+  if (restaurantId && /^R\d{3}$/.test(restaurantId)) {
+    return `/images/restaurants/${restaurantId}.jpg`;
+  }
+  return apiImageUrl || null;
+}
+
+/**
  * Assigns each restaurant in a list a visually distinct, cuisine-accurate image.
  * If another restaurant in the same list already uses that cuisine's image asset,
  * returns `null` so the card renders a tasteful neutral placeholder instead of

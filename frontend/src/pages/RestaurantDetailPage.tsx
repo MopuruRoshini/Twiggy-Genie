@@ -7,6 +7,7 @@ import { useCart } from '../context/CartContext';
 import { useToast } from '../context/ToastContext';
 import { Dish, Restaurant } from '../types';
 import { DishCard } from '../components/DishCard';
+import { resolveRestaurantImage } from '../utils/restaurantImages';
 
 export const RestaurantDetailPage: React.FC = () => {
   const { id } = useParams<{ id: string }>();
@@ -84,7 +85,7 @@ export const RestaurantDetailPage: React.FC = () => {
       <div className="relative rounded-3xl overflow-hidden shadow-soft bg-dark-green text-white min-h-[16rem] sm:min-h-[18rem]">
         {!coverFailed && (
           <img
-            src={restaurant.image_url || `/images/restaurants/${restaurant.id}.jpg`}
+            src={resolveRestaurantImage(restaurant.id, restaurant.image_url) || `/images/restaurants/${restaurant.id}.jpg`}
             alt={`${restaurant.name} — ${restaurant.cuisine} restaurant in ${restaurant.city}`}
             onError={() => setCoverFailed(true)}
             className="w-full h-64 sm:h-72 object-cover opacity-55"

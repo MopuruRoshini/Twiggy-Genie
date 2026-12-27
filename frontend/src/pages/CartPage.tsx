@@ -4,6 +4,7 @@ import { ArrowRight, Clock, ShoppingBag, Trash2 } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { useCart } from '../context/CartContext';
 import { DishImage } from '../components/DishImage';
+import { resolveDishImage } from '../utils/dishImages';
 
 export const CartPage: React.FC = () => {
   const { user } = useAuth();
@@ -54,7 +55,7 @@ export const CartPage: React.FC = () => {
         <div className="md:col-span-2 space-y-3">
           {cart.items.map((item) => (
             <div key={item.dish_id} className="bg-white dark:bg-[#16201B] rounded-2xl p-4 border border-forest/10 shadow-card flex items-center gap-4">
-              <DishImage src={item.image_url} alt={item.dish_name} compact className="w-20 h-20 rounded-xl shrink-0" />
+              <DishImage src={resolveDishImage(item.dish_id, item.image_url)} alt={item.dish_name} compact className="w-20 h-20 rounded-xl shrink-0" />
               <div className="flex-1 min-w-0">
                 <h3 className="font-bold text-base truncate">{item.dish_name}</h3>
                 <p className="text-xs opacity-65">₹{item.unit_price} each • Prep {item.prep_minutes}m</p>

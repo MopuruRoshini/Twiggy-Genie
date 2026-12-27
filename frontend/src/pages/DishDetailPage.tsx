@@ -6,6 +6,7 @@ import { useCart } from '../context/CartContext';
 import { Dish } from '../types';
 import { VegIndicator } from '../components/DishCard';
 import { DishImage } from '../components/DishImage';
+import { resolveDishImage } from '../utils/dishImages';
 
 export const DishDetailPage: React.FC = () => {
   const { id } = useParams<{ id: string }>();
@@ -39,7 +40,7 @@ export const DishDetailPage: React.FC = () => {
 
       <div className="bg-white dark:bg-[#16201B] rounded-3xl overflow-hidden shadow-soft border border-forest/10 grid grid-cols-1 md:grid-cols-2">
         <DishImage
-          src={dish.image_url}
+          src={resolveDishImage(dish.id, dish.image_url)}
           alt={dish.name}
           vegType={dish.veg_type}
           loading="eager"

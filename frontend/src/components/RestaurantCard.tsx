@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
   ArrowRight,
@@ -17,6 +17,7 @@ import {
   UtensilsCrossed,
 } from 'lucide-react';
 import { Restaurant } from '../types';
+import { resolveRestaurantImage } from '../utils/restaurantImages';
 
 interface RestaurantCardProps {
   restaurant: Restaurant;
@@ -92,8 +93,13 @@ export const RestaurantCard: React.FC<RestaurantCardProps> = ({
   const primarySrc =
     imageSrc !== undefined
       ? imageSrc
-      : restaurant.image_url || `/images/restaurants/${restaurant.id}.jpg`;
+      : resolveRestaurantImage(restaurant.id, restaurant.image_url);
   const showImage = Boolean(primarySrc) && !imgFailed;
+
+  useEffect(() => {
+    setImgLoaded(false);
+    setImgFailed(false);
+  }, [primarySrc]);
 
   const dietBadge = restaurant.has_jain
     ? { label: 'Jain', cls: 'bg-amber-50 text-amber-800 border-amber-200/70 dark:bg-amber-900/30 dark:text-amber-200 dark:border-amber-700/40' }
